@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Idea)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/idea.md`; SHA-256 `c88f933258e19dcbf8effebdbb7fda6a06eff9be9d275074e542a80b4060a6c7`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: candidate `checks/idea/`. Idea → Brief is a historical checked checkpoint; no intermediate human approval pending.
+
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (Idea)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
   - Artifact: `99-Archive/published/2026-11-27-zambia-generic-lenacapavir/01-Ideas/2026-11-27-zambia-generic-lenacapavir/idea.md`; current archived SHA-256 `4febff4343214ff30ff688dac3aa2e875d589c1bab4aa6d8044a6fe95b84181c`.
@@ -574,6 +579,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Brief)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/02-Briefs/2026-11-29-terafab-asml-chipmaking/brief.md`; SHA-256 `aa33a0c9b66ad41ad68c5d8be987638290fd509238d75cc689b98baafa6f0484`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/02-Briefs/2026-11-29-terafab-asml-chipmaking/checks/`. Brief → SEO is a historical checked checkpoint.
+
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (Brief)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
   - Artifact: `99-Archive/published/2026-11-27-zambia-generic-lenacapavir/02-Briefs/2026-11-27-zambia-generic-lenacapavir/brief.md`; current archived SHA-256 `6440b1ab8b8dcdd1b512133984708d52e9839f3d1e3bf9dc98cb267a479b7a45`.
@@ -1126,6 +1136,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (SEO)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/03-SEO/2026-11-29-terafab-asml-chipmaking/seo-revision-2.md`; SHA-256 `732649462258cae6ad41dc103da4749ee6220d8102ad1f86325749755baa91b0`; prose 1412; payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; historical checked transition SEO → Draft; no intermediate human gate.
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (SEO)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/03-SEO/2026-11-29-terafab-asml-chipmaking/seo.md`; SHA-256 `dc6a7b2080366bd8d122cafbf5fc0350477633a4c6aa2c321f4677773fc23078`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/03-SEO/2026-11-29-terafab-asml-chipmaking/checks/`. SEO → Draft is a historical checked checkpoint.
 
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (SEO)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
@@ -1769,6 +1789,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Draft)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/04-Drafts/2026-11-29-terafab-asml-chipmaking/draft-revision-2.md`; SHA-256 `7befb82d59968d6f689f188f16f44ee8a03a1180d413d07316993f566837ea8c`; prose 1412; payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; historical checked transition Draft → Creative Edit; no intermediate human gate.
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Draft)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/04-Drafts/2026-11-29-terafab-asml-chipmaking/draft.md`; SHA-256 `5bbd5cff8ea15c4daa1d277eac2fdd6a0681147ea14c2319da4fa1d1ac880f8f`; payload `c3666fbc1be1b14f6ac55df354263d9dd3732fda76912c2ce7888c837c5151a2`; 1,406 prose words.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/04-Drafts/2026-11-29-terafab-asml-chipmaking/checks/`. Draft → Creative Edit is a historical checked checkpoint.
 
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (Draft)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
@@ -2534,6 +2564,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Creative Edit)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/creative-edit-revision-2.md`; SHA-256 `020f39b010e272f00d9597cf44ae9d8e008de0553f8d070c5053ec7d248ac83d`; prose 1412; payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; historical checked transition Creative Edit → Proofread; no intermediate human gate.
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Creative Edit)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/creative-edit.md`; SHA-256 `a354957ad993a3d1f7d9c40cae9b7dc18654582a7e2b39100022ccdb4a0e785d`; payload `287d65cf79a7b30043fc52c5f6be10cbac08ca2ea76b8d545b15da9c058b60b6`; 1,421 prose words.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/checks/creative-result.json`. Creative Edit → Proofread is a historical checked checkpoint.
 
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (Creative Edit)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
@@ -3312,6 +3352,16 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Proofread)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/proofread-revision-2.md`; SHA-256 `e27d5bc26835db9c0c400442cd1ed5ce674f16f02426138020e59e9b61ee53f7`; prose 1412; payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; historical checked transition Proofread → Design; no intermediate human gate.
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Proofread)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/proofread.md`; SHA-256 `2006ba69f07369ba029be4d44df37df8d3f1573719ae257681c1d9742b94d858`; payload `e1ff1526779c829b3ae641b746cb0f28a7dd7b82a6dee171caa091df67bb0268`; 1,416 prose words.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/checks/proofread-result.json`. Proofread → Design is a historical checked checkpoint.
+
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (Proofread)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
   - Artifact: `99-Archive/published/2026-11-27-zambia-generic-lenacapavir/05-Reviews/2026-11-27-zambia-generic-lenacapavir/proofread.md`; current archived SHA-256 `838493b813575a2648b34bef0b2c77cfc7cda3bd63841147b7ae2a4d50f4894f`.
@@ -4082,6 +4132,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Design)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/06-Design/2026-11-29-terafab-asml-chipmaking/design-revision-2.md`; SHA-256 `37f10f9ee9b26bbe19c21191ede72d6743917221f02f9eca08fe7dcfc487bd72`; payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`; 1,412 words.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks/revision-2; historical checked transition Design → Final Approval.
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Design)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/06-Design/2026-11-29-terafab-asml-chipmaking/design.md`; SHA-256 `1b29555f85e8070714e13a086accb9df6203036aab55695b743b3b9019e52ab8`; payload `e1ff1526779c829b3ae641b746cb0f28a7dd7b82a6dee171caa091df67bb0268`; 1,416 prose words.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`; checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/06-Design/2026-11-29-terafab-asml-chipmaking/checks/design-result.json`. Design → Final Approval is a historical checked checkpoint; final review package and pane delivery complete.
 
 - [x] Zambia receives the first generic HIV prevention shots | revision 1 (Design)
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; historical internal checkpoint, never individually human-approved.
@@ -4898,6 +4958,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; approved and published locally by user instruction on 2026-11-29.
+  - Public file: `content/posts/2026-11-29-terafab-asml-chipmaking.md`; approved article payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`; 1,412 prose words.
+  - Decision packet: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-revision-2.md`; current SHA-256 `e9e7e7b13071cf0bb2da5991e9916ac6f5f18b412dd10294f1fd33ec545b5dfb`. Immutable reviewed snapshot: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-2.md`; SHA-256 `9b6e2f649775522dccc10bd66e0aa0f9eaf1f0eb4d4c61a0a07a6932f00ebed5`.
+  - Archive: `99-Archive/published/2026-11-29-terafab-asml-chipmaking`. Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`.
+  - Commit/push and task-owned cleanup authorised; release verification pending. Next: finish authorised release; no editorial approval pending.
 
 - [x] Zambia receives the first generic HIV prevention shots | revision 1
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; approved by Sophie on 2026-11-27.
@@ -5894,6 +5961,15 @@ _Content sent back for changes._
 
 
 ## Revision History
+
+- [x] Historical Request changes: Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Final Approval)
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; superseded by requested revision 2; never approved for publication.
+  - Package: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-1.md`; SHA-256 `4539052d6c7abf0e59b244658c1fa452f3dbf4303ee79324314fee0a41101b9c`.
+  - Reviewer copy: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/reviewer-copy.md`; SHA-256 `5c3856dcda63b037b7242d144f73dbb123a8753f0ad5b739d4c6fdb70134268a`.
+  - Article payload: `e1ff1526779c829b3ae641b746cb0f28a7dd7b82a6dee171caa091df67bb0268`; 1,416 prose words; eight primary sources and 35 exact passages.
+  - Preview: `http://127.0.0.1:1313/posts/terafab-asml-chipmaking/?local-review=1`; direct-route-only; current title/body read back in desktop pane.
+  - Checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/checks/`; Design responsive/isolation receipts; existing shared coffee-badge overlap disclosed. No candidate blocker.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`. Historical disposition: Request changes; local publication complete; no further editorial approval pending. Approve = agreed local publication only; no commit, push or deployment.
 
 - [x] UN chief calls for a global AI safety framework | revision 1 (Final Approval)
   - Candidate: `2026-11-24-un-global-ai-safety-bridgetown`; News; final-review; Request changes; superseded and historical.
