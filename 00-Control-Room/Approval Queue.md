@@ -27,12 +27,12 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ### Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
 
-- [x] Approved for local publication by user instruction on 2026-11-29; published and verified locally.
+- [x] Approved for local publication by user instruction on 2026-11-29; published locally and verified live.
 - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review completed, one merged Dadbot take.
 - Public file: `content/posts/2026-11-29-terafab-asml-chipmaking.md`; article payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`; 1,412 prose words.
-- Decision packet: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-revision-2.md`; SHA-256 `e9e7e7b13071cf0bb2da5991e9916ac6f5f18b412dd10294f1fd33ec545b5dfb`.
+- Decision packet: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-revision-2.md`; SHA-256 `1fce9e4c21fe85db96355cbabee71edebc4decc8c92bff08e812756c06e8cfb7`.
 - Immutable reviewed snapshot: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-2.md`; SHA-256 `9b6e2f649775522dccc10bd66e0aa0f9eaf1f0eb4d4c61a0a07a6932f00ebed5`.
-- Archive/run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`. Commit, push and owned cleanup authorised; release verification pending. No further editorial decision.
+- Archive/run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`. Released live and verified for product commit `91d5a16e4ad598cf1482438477f149461bb2e5c9`; owned preview resources cleaned. No further editorial decision; final records-HEAD receipts retained in the archive.
 
 ### Zambia receives the first generic HIV prevention shots | revision 1
 
@@ -1638,15 +1638,15 @@ Sophie notes: Discarded locally on 2026-07-08.
 
 ### Historical revision 1: Can Terafab break ASML’s grip on advanced chipmaking? | revision 1
 
-- [x] Request changes received: merge the three closing sections; superseded by revision 2 in progress.
+- [x] Request changes received: merge the three closing sections; superseded by approved and published revision 2.
 - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; revision 1.
 - Package: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-1.md`; SHA-256 `4539052d6c7abf0e59b244658c1fa452f3dbf4303ee79324314fee0a41101b9c`.
 - Reviewer copy: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/reviewer-copy.md`; SHA-256 `5c3856dcda63b037b7242d144f73dbb123a8753f0ad5b739d4c6fdb70134268a`.
 - Article payload: `e1ff1526779c829b3ae641b746cb0f28a7dd7b82a6dee171caa091df67bb0268`; 1,416 prose words.
-- Preview: `http://127.0.0.1:1313/posts/terafab-asml-chipmaking/?local-review=1`; isolated and direct-route-only; expected title and distinctive copy read back.
+- Historical preview (stopped): `http://127.0.0.1:1313/posts/terafab-asml-chipmaking/?local-review=1`; isolated and direct-route-only; expected title and distinctive copy read back.
 - Checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/checks/`; 22 viewport pairs, source/evidence/payload and normal-build isolation; shared coffee-badge overlap disclosed. No candidate blocker.
 - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`.
-- Historical decision: Request changes. Approve authorises agreed local publication only; commit, push and deployment remain unapproved.
+- Historical revision-1 decision: Request changes; no publication or release consent at that gate. Revision 2 separately approved and released; no further editorial action.
 
 ### UN chief calls for a global AI safety framework | revision 1
 

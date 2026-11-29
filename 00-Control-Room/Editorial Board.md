@@ -4960,11 +4960,11 @@ See also: [[Approval Queue]]
 ## Published
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
-  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; approved and published locally by user instruction on 2026-11-29.
+  - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; approved, published locally and verified live by user instruction on 2026-11-29.
   - Public file: `content/posts/2026-11-29-terafab-asml-chipmaking.md`; approved article payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`; 1,412 prose words.
-  - Decision packet: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-revision-2.md`; current SHA-256 `e9e7e7b13071cf0bb2da5991e9916ac6f5f18b412dd10294f1fd33ec545b5dfb`. Immutable reviewed snapshot: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-2.md`; SHA-256 `9b6e2f649775522dccc10bd66e0aa0f9eaf1f0eb4d4c61a0a07a6932f00ebed5`.
+  - Decision packet: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-revision-2.md`; current SHA-256 `1fce9e4c21fe85db96355cbabee71edebc4decc8c92bff08e812756c06e8cfb7`. Immutable reviewed snapshot: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-2.md`; SHA-256 `9b6e2f649775522dccc10bd66e0aa0f9eaf1f0eb4d4c61a0a07a6932f00ebed5`.
   - Archive: `99-Archive/published/2026-11-29-terafab-asml-chipmaking`. Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`.
-  - Commit/push and task-owned cleanup authorised; release verification pending. Next: finish authorised release; no editorial approval pending.
+  - Released live and verified for product commit `91d5a16e4ad598cf1482438477f149461bb2e5c9`; task-owned preview resources removed. Next: complete; no editorial action pending. Final records-HEAD receipts are in the archived release checks.
 
 - [x] Zambia receives the first generic HIV prevention shots | revision 1
   - Candidate: `2026-11-27-zambia-generic-lenacapavir`; News; final-review; approved by Sophie on 2026-11-27.
@@ -5967,9 +5967,9 @@ _Content sent back for changes._
   - Package: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/approval-reviewed-revision-1.md`; SHA-256 `4539052d6c7abf0e59b244658c1fa452f3dbf4303ee79324314fee0a41101b9c`.
   - Reviewer copy: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/reviewer-copy.md`; SHA-256 `5c3856dcda63b037b7242d144f73dbb123a8753f0ad5b739d4c6fdb70134268a`.
   - Article payload: `e1ff1526779c829b3ae641b746cb0f28a7dd7b82a6dee171caa091df67bb0268`; 1,416 prose words; eight primary sources and 35 exact passages.
-  - Preview: `http://127.0.0.1:1313/posts/terafab-asml-chipmaking/?local-review=1`; direct-route-only; current title/body read back in desktop pane.
+  - Historical preview (stopped): `http://127.0.0.1:1313/posts/terafab-asml-chipmaking/?local-review=1`; direct-route-only at review; title/body read back in desktop pane.
   - Checks: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/07-Approval/2026-11-29-terafab-asml-chipmaking/checks/`; Design responsive/isolation receipts; existing shared coffee-badge overlap disclosed. No candidate blocker.
-  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`. Historical disposition: Request changes; local publication complete; no further editorial approval pending. Approve = agreed local publication only; no commit, push or deployment.
+  - Run: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/run.md`. Historical disposition: Request changes; no publication or release consent at that revision-1 gate. Revision 2 separately approved and released; no further editorial action.
 
 - [x] UN chief calls for a global AI safety framework | revision 1 (Final Approval)
   - Candidate: `2026-11-24-un-global-ai-safety-bridgetown`; News; final-review; Request changes; superseded and historical.
