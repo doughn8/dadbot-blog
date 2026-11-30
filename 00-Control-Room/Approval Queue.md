@@ -25,6 +25,15 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Weekend roundup: Ballots, a late try and forests in 3D | revision 1
+- Candidate: `2026-11-30-weekend-roundup`; News; final-review; human-approved and published locally, not pushed or deployed.
+- Human decision: “accepted. Commit, push and clean up”; exact reviewed revision 1 accepted; no intermediate human approvals invented.
+- Public file: `content/news/2026-11-30-weekend-roundup-30-november-2026.md`; canonical payload SHA-256 `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words; existing cover-free design.
+- Archive: `99-Archive/published/2026-11-30-weekend-roundup`; immutable reviewed packet SHA-256 `16855419cf2cf54175a6662d6e7ca4ae62c446901f0b96f8ae28371f9f00432e`; current decision packet SHA-256 `4c62131954a2275818425a56d2226dc4f27355ce432acbe116dc1b54759bfa1e`.
+- Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; checks: archived publication evidence gate, normal production/local HTTP parity, all nine source pairs and browser/pane readback.
+- Local preview: normal checkout on loopback 1313, intentionally available while release is held. Existing coffee-badge overlap remains disclosed.
+- Disposition: local publication and obsolete-resource cleanup complete; scoped commit authorised. Push requested but held solely because main automatically deploys and separate deployment consent remains needed. No article revision or further editorial approval pending.
+
 ### Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
 
 - [x] Approved for local publication by user instruction on 2026-11-29; published locally and verified live.

@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] The weekend in five stories | revision 1 (Idea)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/idea.md`; SHA-256 `a4ccdec3337427bf73b2629a03917034f0fe2fdc166cc10b22f3368759387a65`.
+  - Checks: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/checks/idea/result.json`; run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`. Idea → Brief is the checked checkpoint; historical checkpoint only; no intermediate approval pending; local publication is complete; no intermediate approval pending.
+
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Idea)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/01-Ideas/2026-11-29-terafab-asml-chipmaking/idea.md`; SHA-256 `c88f933258e19dcbf8effebdbb7fda6a06eff9be9d275074e542a80b4060a6c7`.
@@ -579,6 +584,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] The weekend in five stories | revision 1 (Brief)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/02-Briefs/2026-11-30-weekend-roundup/brief.md`; SHA-256 `fe56c3c70f0f24306f32ce621e4e19505c0e8c3e1d2702c50807c1c0dae8c091`; checks: `99-Archive/published/2026-11-30-weekend-roundup/02-Briefs/2026-11-30-weekend-roundup/checks/result.json`.
+  - Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; Brief → SEO is the checked checkpoint; historical checkpoint only; no intermediate approval pending; local publication is complete; no intermediate approval pending.
+
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Brief)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/02-Briefs/2026-11-29-terafab-asml-chipmaking/brief.md`; SHA-256 `aa33a0c9b66ad41ad68c5d8be987638290fd509238d75cc689b98baafa6f0484`.
@@ -1136,6 +1146,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] The weekend in five stories | revision 1 (SEO)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/03-SEO/2026-11-30-weekend-roundup/seo.md`; SHA-256 `4c67103a1e60585a1b31e82056de380af899db519aac8dff2c6ee4c7cbd62028`; checks: `99-Archive/published/2026-11-30-weekend-roundup/03-SEO/2026-11-30-weekend-roundup/checks/result.json`.
+  - Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; SEO → Draft is the checked checkpoint; historical checkpoint only; no intermediate approval pending; local publication is complete; no intermediate approval pending.
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (SEO)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
@@ -1789,6 +1804,12 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] The weekend in five stories | revision 1 (Draft)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/04-Drafts/2026-11-30-weekend-roundup/draft.md`; SHA-256 `17185b1cc1adcc3bd4616fcfe2845b2172ae548733d83367db1dc7b0ba5de6a2`; payload `70c72f0f161862a1aa611afef9a960a42cbc0e9fc699506c746ad29d852eb4fc`; 552 citation-stripped prose words.
+  - Checks: `99-Archive/published/2026-11-30-weekend-roundup/04-Drafts/2026-11-30-weekend-roundup/checks/result.json`; semantic audit and extracted strict evidence/coverage passed. Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; Draft → Creative Edit is the checked checkpoint.
+  - Historical checked checkpoint; no intermediate human approval pending. Local publication complete; no intermediate approval pending.
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Draft)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
@@ -2564,6 +2585,12 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] The weekend in five stories | revision 1 (Creative Edit)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/05-Reviews/2026-11-30-weekend-roundup/creative-edit.md`; SHA-256 `57cb991312e96b556b07a728bdadcfc9f7a252fde34ca28069053719524e6882`; payload `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words.
+  - Checks: `99-Archive/published/2026-11-30-weekend-roundup/05-Reviews/2026-11-30-weekend-roundup/checks/creative-edit/result.json`; run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; Creative Edit → Proofread is the checked checkpoint.
+  - Historical checked checkpoint; no intermediate human approval pending. Local publication complete; no intermediate approval pending.
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Creative Edit)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
@@ -3352,6 +3379,12 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] The weekend in five stories | revision 1 (Proofread)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/05-Reviews/2026-11-30-weekend-roundup/proofread.md`; SHA-256 `8bc96e1df146a3a720755ecddf0f9d3535cd02ae2c8cb03ba31cdefc7114783c`; payload `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words.
+  - Checks: `99-Archive/published/2026-11-30-weekend-roundup/05-Reviews/2026-11-30-weekend-roundup/checks/proofread/result.json`; run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; Proofread → Design is the checked checkpoint.
+  - Historical checked checkpoint; no intermediate human approval pending. Local publication complete; no intermediate approval pending.
+
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Proofread)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-11-29-terafab-asml-chipmaking/05-Reviews/2026-11-29-terafab-asml-chipmaking/proofread-revision-2.md`; SHA-256 `e27d5bc26835db9c0c400442cd1ed5ce674f16f02426138020e59e9b61ee53f7`; prose 1412; payload `c3f1564a05e036c546c4ec378ddc943ba3153a8f8ee8b545007a462ec1df8831`.
@@ -4132,6 +4165,12 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] The weekend in five stories | revision 1 (Design)
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-11-30-weekend-roundup/06-Design/2026-11-30-weekend-roundup/design.md`; SHA-256 `eca5f04227d26b2076d35bcdf863be3ecbd5f5dfb28002c8e0b6957ffb4e541f`; payload `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words.
+  - Checks: `99-Archive/published/2026-11-30-weekend-roundup/06-Design/2026-11-30-weekend-roundup/checks/result.json`; isolated preview and production exclusion, 20-width/80-state matrix, sources and actual screenshot inspection verified; existing coffee-badge overlap disclosed with scroll recovery.
+  - Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; Design → Final Approval is the checked checkpoint; historical checkpoint only; final delivery closeout verified; local publication is complete; no intermediate approval pending.
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2 (Design)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; internally checked, not human-approved.
@@ -4958,6 +4997,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Weekend roundup: Ballots, a late try and forests in 3D | revision 1
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; human-approved and published locally on the 30th of November 2026.
+  - Public file: `content/news/2026-11-30-weekend-roundup-30-november-2026.md`; canonical payload SHA-256 `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words; text-led, no cover.
+  - Archive: `99-Archive/published/2026-11-30-weekend-roundup`; reviewed snapshot SHA-256 `16855419cf2cf54175a6662d6e7ca4ae62c446901f0b96f8ae28371f9f00432e`; current decision packet `99-Archive/published/2026-11-30-weekend-roundup/07-Approval/2026-11-30-weekend-roundup/approval.md`, SHA-256 `4c62131954a2275818425a56d2226dc4f27355ce432acbe116dc1b54759bfa1e`.
+  - Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; publication, exact metadata/source/body checks, archive preservation and normal local HTTP/browser/readback verified.
+  - Disposition: editorial workflow complete; obsolete isolated resources cleaned and archive verified. Push requested, held solely for the separately reserved automatic deployment approval. Normal local publication remains available; unrelated control edits stay unstaged.
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; approved, published locally and verified live by user instruction on 2026-11-29.
