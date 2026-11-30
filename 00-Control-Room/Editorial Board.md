@@ -4999,11 +4999,12 @@ See also: [[Approval Queue]]
 ## Published
 
 - [x] Weekend roundup: Ballots, a late try and forests in 3D | revision 1
-  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; human-approved and published locally on the 30th of November 2026.
+  - Candidate: `2026-11-30-weekend-roundup`; News; final-review; accepted, published locally and verified live on the 30th of November 2026.
   - Public file: `content/news/2026-11-30-weekend-roundup-30-november-2026.md`; canonical payload SHA-256 `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words; text-led, no cover.
-  - Archive: `99-Archive/published/2026-11-30-weekend-roundup`; reviewed snapshot SHA-256 `16855419cf2cf54175a6662d6e7ca4ae62c446901f0b96f8ae28371f9f00432e`; current decision packet `99-Archive/published/2026-11-30-weekend-roundup/07-Approval/2026-11-30-weekend-roundup/approval.md`, SHA-256 `4c62131954a2275818425a56d2226dc4f27355ce432acbe116dc1b54759bfa1e`.
-  - Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; publication, exact metadata/source/body checks, archive preservation and normal local HTTP/browser/readback verified.
-  - Disposition: editorial workflow complete; obsolete isolated resources cleaned and archive verified. Push requested, held solely for the separately reserved automatic deployment approval. Normal local publication remains available; unrelated control edits stay unstaged.
+  - Archive: `99-Archive/published/2026-11-30-weekend-roundup`; immutable reviewed snapshot SHA-256 `16855419cf2cf54175a6662d6e7ca4ae62c446901f0b96f8ae28371f9f00432e`; current decision packet `99-Archive/published/2026-11-30-weekend-roundup/07-Approval/2026-11-30-weekend-roundup/approval.md`, SHA-256 `336d73ae68e7d91d3a0ebfe42e4003aeb72f0a84d7acf561af77cc8fa95d8f4a`.
+  - Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; complete stage history and publication/live/cleanup receipts retained locally.
+  - Release: product commit `b51106f3d60ab97d68a41edd6b8a922c01f36120` pushed; Pages run `46386373639` passed build and deploy; canonical article, homepage and News listing match the approved body, metadata, one title/TL;DR and nine ordered source pairs.
+  - Disposition: editorial workflow complete; all task-owned QA/local-preview resources cleaned. No approval pending. Unrelated dirty control edits preserved and unstaged; final record-only verification retained in the local archive.
 
 - [x] Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; approved, published locally and verified live by user instruction on 2026-11-29.

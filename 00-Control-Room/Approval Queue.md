@@ -26,13 +26,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 ## Approved
 
 ### Weekend roundup: Ballots, a late try and forests in 3D | revision 1
-- Candidate: `2026-11-30-weekend-roundup`; News; final-review; human-approved and published locally, not pushed or deployed.
-- Human decision: “accepted. Commit, push and clean up”; exact reviewed revision 1 accepted; no intermediate human approvals invented.
+- Candidate: `2026-11-30-weekend-roundup`; News; final-review; accepted, published locally, pushed and verified live.
+- Human authority: “accepted. Commit, push and clean up”; subsequent explicit automatic deployment reply “Push and deploy this article”. No intermediate human approvals invented.
 - Public file: `content/news/2026-11-30-weekend-roundup-30-november-2026.md`; canonical payload SHA-256 `69dc6f3b360188add8f79958e39ac4655781bd4ee6c9b0d09d1606759fadca32`; 532 prose words; existing cover-free design.
-- Archive: `99-Archive/published/2026-11-30-weekend-roundup`; immutable reviewed packet SHA-256 `16855419cf2cf54175a6662d6e7ca4ae62c446901f0b96f8ae28371f9f00432e`; current decision packet SHA-256 `4c62131954a2275818425a56d2226dc4f27355ce432acbe116dc1b54759bfa1e`.
-- Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; checks: archived publication evidence gate, normal production/local HTTP parity, all nine source pairs and browser/pane readback.
-- Local preview: normal checkout on loopback 1313, intentionally available while release is held. Existing coffee-badge overlap remains disclosed.
-- Disposition: local publication and obsolete-resource cleanup complete; scoped commit authorised. Push requested but held solely because main automatically deploys and separate deployment consent remains needed. No article revision or further editorial approval pending.
+- Archive: `99-Archive/published/2026-11-30-weekend-roundup`; immutable reviewed packet SHA-256 `16855419cf2cf54175a6662d6e7ca4ae62c446901f0b96f8ae28371f9f00432e`; current decision packet SHA-256 `336d73ae68e7d91d3a0ebfe42e4003aeb72f0a84d7acf561af77cc8fa95d8f4a`.
+- Run: `99-Archive/published/2026-11-30-weekend-roundup/01-Ideas/2026-11-30-weekend-roundup/run.md`; complete stage, publication and release evidence preserved locally.
+- Live: https://dadbot.blog/news/weekend-roundup-30-november-2026/ ; exact approved body, metadata, single title/TL;DR and nine ordered source pairs verified; homepage and News listing present.
+- Release: product `b51106f3d60ab97d68a41edd6b8a922c01f36120`; Pages run `46386373639` build/deploy successful. Live browser checks at 390/768/1280 passed; existing coffee-badge limitation unchanged.
+- Disposition: editorial workflow complete; local preview intentionally stopped, task-owned QA/cache resources cleaned, no approval pending. Unrelated control edits excluded; final record-only verification retained locally.
 
 ### Can Terafab break ASML’s grip on advanced chipmaking? | revision 2
 
