@@ -26,14 +26,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 ## Approved
 
 ### What AI’s encryption discovery actually changes | revision 1
-- Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; human-approved, published locally and archived; task-owned cleanup complete.
+- Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; human-approved, published and verified live; archived; task-owned cleanup complete.
 - Public file: `content/news/2026-12-01-ai-encryption-discovery.md`; payload `da6f46946ef16cceb66bbae8b2dc888cec9e86a4bbab26974bf017968af69594`; source SHA-256 `355fd768509189f2a8bb4446ee47818a4a34234a847faae803fe0e283281b7cd`; 1,025 prose words.
 - Human authority: “approved. commit, push and clean up”; exact revision 1/public metadata. Commit/push/cleanup separately recorded; subsequent user “approved” also permits the automatic deployment triggered by the main push.
-- Current packet: `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval.md`; SHA-256 `d9558828d1ae0ccdbaff553230234544a6dd7c15f51827ac68b547dbcf1129ed`. Immutable reviewed packet: `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval-reviewed.md`; SHA-256 `7922ee3a617e2dde13e507cd883bae46427c5cea7ef2a4fcc74582a648cf5494`.
+- Current packet: `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval.md`; SHA-256 `4c8d297f7aa871f368d22ff45244d4d6755b596a29d24353cf4b2e72ebfdbbde`. Immutable reviewed packet: `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval-reviewed.md`; SHA-256 `7922ee3a617e2dde13e507cd883bae46427c5cea7ef2a4fcc74582a648cf5494`.
 - Archive/run: `99-Archive/published/2026-12-01-ai-encryption-discovery/01-Ideas/2026-12-01-ai-encryption-discovery/run.md`. Seven bundles and all 200 pre-move files verified; source/claim audits, screenshots, production comparator inputs and actual local desktop readback retained.
 - Verification: approved article/metadata/source equality, normal production/local builds, home/News/article HTTP 200, phone/tablet/desktop browser checks; Node 22 suite 277 passed, Python 3.11 suite 16 passed. Existing shared coffee-badge overlap disclosed, unchanged.
 - Cleanup: owned QA/server processes exited, port 1313 closed, all 23 proved temporary cache children removed; private archive remains local-only. Unrelated dirty control-record work preserved unstaged.
-- Next: complete the authorised main push and verify the exact-SHA deployment/live copy. No new approval pending; GitHub/live verification not yet executed.
+- Next: none for the article. Product 1f8cb2cefcfac6c09d8925ec2815183403f05354 and run 46612639758 verified live; final records-HEAD verification is retained in the private run.
 
 ### Weekend roundup: Ballots, a late try and forests in 3D | revision 1
 - Candidate: `2026-11-30-weekend-roundup`; News; final-review; accepted, published locally, pushed and verified live.

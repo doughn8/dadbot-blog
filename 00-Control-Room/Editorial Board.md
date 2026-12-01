@@ -9,8 +9,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Idea)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/01-Ideas/2026-12-01-ai-encryption-discovery/idea.md`; SHA-256 `f5ad9529b62e1ee8bb5c9d92110fe7d3358e4d4cff265fb4f242d4288a70a71b`; immutable original `idea-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/01-Ideas/2026-12-01-ai-encryption-discovery/idea.md`; SHA-256 `8f7abc62cbe13a961fd01fceca9eea916798af1512af562f880a5cb155973b87`; immutable original `idea-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (Idea)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -591,8 +591,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Brief)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/02-Briefs/2026-12-01-ai-encryption-discovery/brief.md`; SHA-256 `79bbb7286fe5ee38dc7eef44989b4db36187e02ca09bab7a3f52063e081c7b9a`; immutable original `brief-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/02-Briefs/2026-12-01-ai-encryption-discovery/brief.md`; SHA-256 `931044a6140145bf4cec005fd543305635879a5998bbc117ec6a17152faa1ba7`; immutable original `brief-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (Brief)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -1159,8 +1159,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (SEO)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/03-SEO/2026-12-01-ai-encryption-discovery/seo.md`; SHA-256 `baabbe5b58bb3de170da184e5343cd01fa65173ad0aad9d0250b04922885d73f`; immutable original `seo-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/03-SEO/2026-12-01-ai-encryption-discovery/seo.md`; SHA-256 `3842bb94967f07405258deedc424fae4d71ca33701fe5447ee28adb25ddb4002`; immutable original `seo-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (SEO)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -1822,8 +1822,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Draft)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/04-Drafts/2026-12-01-ai-encryption-discovery/draft.md`; SHA-256 `c41d873db530544356cfe8e0ad880bc535fda2405a558fb2289bae52958f8076`; immutable original `draft-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/04-Drafts/2026-12-01-ai-encryption-discovery/draft.md`; SHA-256 `b9fd5cc3359480e86591fa97822ff008843ae661926d68e7989d7be0abaef721`; immutable original `draft-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (Draft)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -2608,8 +2608,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Creative Edit)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/05-Reviews/2026-12-01-ai-encryption-discovery/creative-edit.md`; SHA-256 `c3ed9d6e370debb40027e0fecd8bef265ac94b89ba7658c1e83c5fc0c2960720`; immutable original `creative-edit-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/05-Reviews/2026-12-01-ai-encryption-discovery/creative-edit.md`; SHA-256 `87981818d446e47106f40b3248be426f990aeeee85cfe6c6cc1016d5ad548505`; immutable original `creative-edit-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (Creative Edit)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -3406,8 +3406,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Proofread)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/05-Reviews/2026-12-01-ai-encryption-discovery/proofread.md`; SHA-256 `4af142c5c8f63744348cd273239456aa2339b909cca4f4dde26900945cee5ce2`; immutable original `proofread-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/05-Reviews/2026-12-01-ai-encryption-discovery/proofread.md`; SHA-256 `77b9dfc173d63bbbc0767f6efc5fb8a9363ad4f3c29bf3b762cba240e13773db`; immutable original `proofread-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (Proofread)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -4198,8 +4198,8 @@ A simple Obsidian board for tracking Dadbot work.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Design)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
-  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/06-Design/2026-12-01-ai-encryption-discovery/design.md`; SHA-256 `8003d9c0c80cb122b3b129637c32b26c9216d85f63143bfa0f35d78808e69dcc`; immutable original `design-checked.md` retained.
-  - Disposition: approved revision 1 published locally; no intermediate approval pending. Commit, push, automatic deployment and cleanup authorised; release verification in progress; see archived run.
+  - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/06-Design/2026-12-01-ai-encryption-discovery/design.md`; SHA-256 `27b19669714ea0517b71ae9f0b97ee9137c5699240cb93ba0c62a59f274b885a`; immutable original `design-checked.md` retained.
+  - Disposition: approved revision 1 published locally; no intermediate approval pending. Approved article published and verified live; no further editorial approval or article action pending. Final-HEAD release receipts are retained in the archived run.
 
 - [x] The weekend in five stories | revision 1 (Design)
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; internally checked, not human-approved.
@@ -5034,13 +5034,13 @@ See also: [[Approval Queue]]
 ## Published
 
 - [x] What AI’s encryption discovery actually changes | revision 1
-  - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; approved and published locally; archived; task-owned cleanup complete.
+  - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; approved, published and verified live; archived; task-owned cleanup complete.
   - Public file: `content/news/2026-12-01-ai-encryption-discovery.md`; source SHA-256 `355fd768509189f2a8bb4446ee47818a4a34234a847faae803fe0e283281b7cd`; payload `da6f46946ef16cceb66bbae8b2dc888cec9e86a4bbab26974bf017968af69594`; 1,025 prose words.
   - Decision: user “approved. commit, push and clean up”. Local publication, commit, push and owned cleanup authorised; subsequent user reply “approved” separately permits automatic deployment.
-  - Packet: `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval.md`; current decision-packet SHA-256 `d9558828d1ae0ccdbaff553230234544a6dd7c15f51827ac68b547dbcf1129ed`. Immutable reviewed packet `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval-reviewed.md`; SHA-256 `7922ee3a617e2dde13e507cd883bae46427c5cea7ef2a4fcc74582a648cf5494`.
+  - Packet: `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval.md`; current decision-packet SHA-256 `4c8d297f7aa871f368d22ff45244d4d6755b596a29d24353cf4b2e72ebfdbbde`. Immutable reviewed packet `99-Archive/published/2026-12-01-ai-encryption-discovery/07-Approval/2026-12-01-ai-encryption-discovery/approval-reviewed.md`; SHA-256 `7922ee3a617e2dde13e507cd883bae46427c5cea7ef2a4fcc74582a648cf5494`.
   - Run: `99-Archive/published/2026-12-01-ai-encryption-discovery/01-Ideas/2026-12-01-ai-encryption-discovery/run.md`; public/production/build/browser/evidence and exact metadata/source parity verified. Local Node 22: 277 tests; Python 3.11: 16 tests passed. Shared coffee-badge overlap unchanged.
   - Cleanup: seven bundles/200 pre-move files preserved; owned QA/server stopped; port 1313 closed; 23 disposable cache children removed. Private archive stays local-only; unrelated control edits remain unstaged.
-  - Next: complete the authorised main push and exact-SHA deployment/live checks. No further approval pending; no push or live deployment performed yet.
+  - Next: none for the article. Product 1f8cb2cefcfac6c09d8925ec2815183403f05354 and run 46612639758 verified live; final records-HEAD verification is retained in the private run.
 
 - [x] Weekend roundup: Ballots, a late try and forests in 3D | revision 1
   - Candidate: `2026-11-30-weekend-roundup`; News; final-review; accepted, published locally and verified live on the 30th of November 2026.
