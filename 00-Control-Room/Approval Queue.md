@@ -26,14 +26,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 ## Approved
 
 ### Warren Buffett dies aged 96: his life and what follows | revision 2
-- Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; user-approved correction, published-locally and archived.
+- Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; human-approved correction, published and verified live; archived; task-owned cleanup complete.
 - Authority: original “approved” plus “yes” to the exact foundation-name correction, verification and local publication; commit, push and task-owned cleanup subsequently authorised; automatic deployment effect explicitly approved.
 - Public content: `content/news/2026-12-02-warren-buffett-dies-aged-96.md`; payload `d11e05d38fac0dba56b21d8429d2c94e9b38443bd4592e7c3661eea0817499ba`; 1039 prose words. Only the authorised name changed; public metadata unchanged.
-- Current packet: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`; SHA-256 `bf9d2eceb2db8a5c4f85d5493590896b40bac886a82c9260ec0da3e923f66a99`. Complete reviewer copy: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/final-review-revision-2.md`; SHA-256 `1efc2c08a18e8cbd89c54122d2bf4d0c677682dd81a1e4ea912f3443345e7afb`.
+- Current packet: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`; SHA-256 `f9f4438cc3603c02b958fc89205686fb450ec56bae297096526d25be1749893d`. Complete reviewer copy: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/final-review-revision-2.md`; SHA-256 `1efc2c08a18e8cbd89c54122d2bf4d0c677682dd81a1e4ea912f3443345e7afb`.
 - Original review and decision snapshots remain byte-exact in the archive; original corrupt payload was not published. All 170 discovered pre-move files preserved and hash-verified; mutable bookkeeping recorded separately.
 - Run/checklist: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/publish-checklist.md`. Local source/build/HTTP/browser/desktop delivery verified; existing shared coffee-badge limitation disclosed.
-- Local preview/cleanup: intentionally stopped; 25 command-proved cache children and empty parent removed; complete evidence/archive retained. Push and automatic deployment explicitly approved; exact-SHA verification follows execution.
-- [x] Approve — exact correction and local publication only, executed and verified. No article approval pending. Release authority complete: push and automatic deployment approved; product commit and cleanup verified; exact-SHA remote/workflow/live receipts retained locally.
+- Local preview/cleanup: intentionally stopped; 25 command-proved cache children and empty parent removed; complete evidence/archive retained. Approved push and deployment verified at `1943d502a0b81c5982602a5f939f506459e38534`, workflow run 46924504723; final records-HEAD receipts retained locally.
+- [x] Approve — exact correction and local publication only, executed and verified. No article approval pending. Release complete: live article and cleanup verified; final records-HEAD results retained in local receipts. No pending editorial or cleanup gate.
 
 ### What AI’s encryption discovery actually changes | revision 1
 - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; human-approved, published and verified live; archived; task-owned cleanup complete.
