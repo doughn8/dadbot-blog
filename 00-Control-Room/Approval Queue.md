@@ -25,6 +25,16 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Warren Buffett dies aged 96: his life and what follows | revision 2
+- Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; user-approved correction, published-locally and archived.
+- Authority: original “approved” plus “yes” to the exact foundation-name correction, verification and local publication; commit, push and task-owned cleanup subsequently authorised; automatic deployment effect separately pending.
+- Public content: `content/news/2026-12-02-warren-buffett-dies-aged-96.md`; payload `d11e05d38fac0dba56b21d8429d2c94e9b38443bd4592e7c3661eea0817499ba`; 1039 prose words. Only the authorised name changed; public metadata unchanged.
+- Current packet: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`; SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. Complete reviewer copy: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/final-review-revision-2.md`; SHA-256 `1efc2c08a18e8cbd89c54122d2bf4d0c677682dd81a1e4ea912f3443345e7afb`.
+- Original review and decision snapshots remain byte-exact in the archive; original corrupt payload was not published. All 170 discovered pre-move files preserved and hash-verified; mutable bookkeeping recorded separately.
+- Run/checklist: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/publish-checklist.md`. Local source/build/HTTP/browser/desktop delivery verified; existing shared coffee-badge limitation disclosed.
+- Local preview/cleanup: intentionally stopped; 25 command-proved cache children and empty parent removed; complete evidence/archive retained. Push held solely for automatic deployment-effect consent.
+- [x] Approve — exact correction and local publication only, executed and verified. No article approval pending. Release gate: push already authorised but held for its reserved automatic deployment effect; commit identity retained in local release receipts.
+
 ### What AI’s encryption discovery actually changes | revision 1
 - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; human-approved, published and verified live; archived; task-owned cleanup complete.
 - Public file: `content/news/2026-12-01-ai-encryption-discovery.md`; payload `da6f46946ef16cceb66bbae8b2dc888cec9e86a4bbab26974bf017968af69594`; source SHA-256 `355fd768509189f2a8bb4446ee47818a4a34234a847faae803fe0e283281b7cd`; 1,025 prose words.

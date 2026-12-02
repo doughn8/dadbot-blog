@@ -7,6 +7,12 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Warren Buffett dies aged 96 | revision 1 (Idea)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/idea.md`; SHA-256 `ec700dd4c893d7ef1c3fc786a312a58658e5f1f851448ef666e0a5658ca7b951`.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checks: candidate `checks/idea/result.json`. Historical Idea checkpoint; complete. No Idea approval pending.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
+
 - [x] What AI’s encryption discovery actually changes | revision 1 (Idea)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
   - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/01-Ideas/2026-12-01-ai-encryption-discovery/idea.md`; SHA-256 `8f7abc62cbe13a961fd01fceca9eea916798af1512af562f880a5cb155973b87`; immutable original `idea-checked.md` retained.
@@ -589,6 +595,12 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Warren Buffett dies aged 96 | revision 1 (Brief)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/02-Briefs/2026-12-02-warren-buffett-obituary/brief.md`; SHA-256 `d3ba1bb54aa41f5044ef6b31f6ec8682ccf25f1ab609e9733d1751c466d24d2b`.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checks: Brief checks/brief/result.json. Historical Brief checkpoint; complete. No Brief approval pending.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
+
 - [x] What AI’s encryption discovery actually changes | revision 1 (Brief)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
   - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/02-Briefs/2026-12-01-ai-encryption-discovery/brief.md`; SHA-256 `931044a6140145bf4cec005fd543305635879a5998bbc117ec6a17152faa1ba7`; immutable original `brief-checked.md` retained.
@@ -1156,6 +1168,12 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Warren Buffett dies aged 96 | revision 1 (SEO)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/03-SEO/2026-12-02-warren-buffett-obituary/seo.md`; SHA-256 `08d1c3b1a249ade76d957f30117e5821f331c6bf79eb8ee7ce0976e95936f01e`.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checks: SEO checks/seo/result.json. Historical SEO checkpoint; complete. No SEO approval pending.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (SEO)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
@@ -1819,6 +1837,12 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Warren Buffett dies aged 96 | revision 1 (Draft)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/04-Drafts/2026-12-02-warren-buffett-obituary/draft.md`; SHA-256 `f272c571367d22a75459cb2c42f83c1ed6adf7051624d5e70dc574d4b481e6a8`; payload `318146c1b2e61ac69214b552c8de3e07d8a919b2a75cc6ceeda36ba88a7e4caa`; 1042 prose words.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checks: Draft checks/draft/result.json and claim-audit.json. Historical Draft checkpoint; complete. No Draft approval pending.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Draft)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
@@ -2605,6 +2629,14 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Warren Buffett dies aged 96 | revision 1 (Creative Edit)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/05-Reviews/2026-12-02-warren-buffett-obituary/creative-edit.md`; SHA-256 `d48845e32d96c665684bd15b6eba1a0a93167c6987bdce50931d87ab8f986996`; payload `31ba5c95c5abeaa844e13ea633e37efd45ca46eec74a9a82431519ce28cd58a7`; 1040 prose words.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checks: Review checks/creative-edit/result.json. Historical Creative Edit checkpoint; complete. No intermediate approval pending.
+  - Readiness correction: historical substantive checkpoint invalidated by foundation-name corruption found before publication; original receipts retained. Subsequently resolved by explicit one-name correction/local-publication authority; revision 2 verified and published locally.
+  - Revision 2 correction checked: `99-Archive/published/2026-12-02-warren-buffett-obituary/05-Reviews/2026-12-02-warren-buffett-obituary/creative-edit-revision-2.md`; SHA-256 `e389cd27659383ff892742f9110fcbd1e19406ffe1177d5bf5bff9215e24095d`; ledger `bc41467490f79a6d77793eb0f19465125aa1a8baaddd5ddfbbb8a0c9cfbf629a`; payload `d11e05d38fac0dba56b21d8429d2c94e9b38443bd4592e7c3661eea0817499ba`. Original corrupt checkpoint retained as invalidated history.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Creative Edit)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
@@ -3404,6 +3436,14 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Warren Buffett dies aged 96 | revision 1 (Proofread)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/05-Reviews/2026-12-02-warren-buffett-obituary/proofread.md`; SHA-256 `08f32e3b70c68bbd40115a4cf983ef836c418ddc615385b8cf97e7c772184c04`; payload `31ba5c95c5abeaa844e13ea633e37efd45ca46eec74a9a82431519ce28cd58a7`; 1040 prose words.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checks: Review checks/proofread/result.json. Historical Proofread checkpoint; complete. No intermediate approval pending.
+  - Readiness correction: historical substantive checkpoint invalidated by foundation-name corruption found before publication; original receipts retained. Subsequently resolved by explicit one-name correction/local-publication authority; revision 2 verified and published locally.
+  - Revision 2 correction checked: `99-Archive/published/2026-12-02-warren-buffett-obituary/05-Reviews/2026-12-02-warren-buffett-obituary/proofread-revision-2.md`; SHA-256 `4146df89716b4c0c2cc3d593840eab69b858fd80c3993029235d3c8924f30a1c`; ledger `bc41467490f79a6d77793eb0f19465125aa1a8baaddd5ddfbbb8a0c9cfbf629a`; payload `d11e05d38fac0dba56b21d8429d2c94e9b38443bd4592e7c3661eea0817499ba`. Original corrupt checkpoint retained as invalidated history.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
+
 - [x] What AI’s encryption discovery actually changes | revision 1 (Proofread)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
   - Artifact: `99-Archive/published/2026-12-01-ai-encryption-discovery/05-Reviews/2026-12-01-ai-encryption-discovery/proofread.md`; SHA-256 `77b9dfc173d63bbbc0767f6efc5fb8a9363ad4f3c29bf3b762cba240e13773db`; immutable original `proofread-checked.md` retained.
@@ -4195,6 +4235,14 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Warren Buffett dies aged 96 | revision 1 (Design)
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/06-Design/2026-12-02-warren-buffett-obituary/design.md`; SHA-256 `0c2efb322cfad5d616598857186eaedaea8932a3dae1a7075b48533e28edb684`; payload `31ba5c95c5abeaa844e13ea633e37efd45ca46eec74a9a82431519ce28cd58a7`.
+  - Run: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; checked isolated build/HTTP/23-width matrix. Existing shared coffee-badge obstruction disclosed; no CSS changed. Historical Design checkpoint; complete. Historical revision 1 delivery retained; the user’s real approval and exact revision 2 correction/local publication are complete. No decision pending.
+  - Readiness correction: historical substantive checkpoint invalidated by foundation-name corruption found before publication; original receipts retained. Subsequently resolved by explicit one-name correction/local-publication authority; revision 2 verified and published locally.
+  - Revision 2 Design checked: `99-Archive/published/2026-12-02-warren-buffett-obituary/06-Design/2026-12-02-warren-buffett-obituary/design-revision-2.md`; SHA-256 `488276114bac62bf3f57a04667c091224d64874d1b9849f3df74a2c5c750b7ac`; payload `d11e05d38fac0dba56b21d8429d2c94e9b38443bd4592e7c3661eea0817499ba`; normal checkout rendering and corrected desktop readback verified.
+  - Final disposition: revision 2 published locally and archived; current packet `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`, SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. This earlier stage is historical, not a pending approval.
 
 - [x] What AI’s encryption discovery actually changes | revision 1 (Design)
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; historical internal checkpoint, not a separate human approval.
@@ -5032,6 +5080,17 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Warren Buffett dies aged 96: his life and what follows | revision 2
+  - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; published-locally and archived; local commit/push/cleanup authorised, automatic deployment effect pending.
+  - Content: `content/news/2026-12-02-warren-buffett-dies-aged-96.md`; exact approved corrected payload `d11e05d38fac0dba56b21d8429d2c94e9b38443bd4592e7c3661eea0817499ba`; 1039 prose words; unchanged public metadata.
+  - Authority: user “approved” original final package, then “yes” to the one foundation-name correction, verification and local publication. Subsequent “ok commit, push and clean up” grants those permissions; automatic deployment effect remains separately pending.
+  - Current decision packet: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-revision-2.md`; SHA-256 `7009a745b082583554652fcb3aa7e0a6014d87bff3e287d5aed49f71c4e459d9`. Reviewer copy: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/final-review-revision-2.md`; SHA-256 `1efc2c08a18e8cbd89c54122d2bf4d0c677682dd81a1e4ea912f3443345e7afb`.
+  - Immutable reviewed snapshot: `99-Archive/published/2026-12-02-warren-buffett-obituary/07-Approval/2026-12-02-warren-buffett-obituary/approval-reviewed-r1.md`; SHA-256 `a6f2e657888e29b6b06e7e3c6694e4eadcea85dce947ac87f55b2af28e8102cd`; corrupt original never published.
+  - Run/archive: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/run.md`; movement-manifest.json and movement-verification.json preserve all 170 pre-move files; intentional bookkeeping tracked separately.
+  - Verified: source-publication gate before write; exact one-name delta; normal build/list; 277 Node 22 and 16 Python 3.11 tests; home/News/article HTTP 200; six source anchors; 23 widths/115 states; inspected screenshots; exact corrected desktop readback; owned QA exited.
+  - Preview/cleanup: intentionally stopped; all 25 owned cache children and empty parent removed; definitive evidence retained in archive. Existing shared coffee-badge limitation remains unchanged.
+  - Release gate: hold the authorised push only for separate consent to its automatic deployment effect. Commit identity retained in local release receipts. Cleanup complete; no article approval pending.
 
 - [x] What AI’s encryption discovery actually changes | revision 1
   - Candidate: `2026-12-01-ai-encryption-discovery`; News; final-review; approved, published and verified live; archived; task-owned cleanup complete.
