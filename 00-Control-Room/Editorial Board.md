@@ -7,6 +7,13 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Germany considers a €6.7 billion space-defence investment | revision 1 (Idea)
+  - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-03-germany-space-defence-investment/01-Ideas/2026-12-03-germany-space-defence-investment/idea.md`; SHA-256 `f6f9cc5ddf69c654dce7d2995332b68e7fe49e38291f92078353969feb9e0679`.
+  - Ledger: `99-Archive/published/2026-12-03-germany-space-defence-investment/01-Ideas/2026-12-03-germany-space-defence-investment/sources-idea.json`; SHA-256 `117633667df8ce76fad957e07ae263c552884ccf08891147921c301ab1bbd07d`; 4 sources, 14 quotations.
+  - Run: `99-Archive/published/2026-12-03-germany-space-defence-investment/01-Ideas/2026-12-03-germany-space-defence-investment/run.md`; checks: `99-Archive/published/2026-12-03-germany-space-defence-investment/01-Ideas/2026-12-03-germany-space-defence-investment/checks/idea/result.json`. Historical checkpoint; no Idea approval pending.
+
+
 - [x] Warren Buffett dies aged 96 | revision 1 (Idea)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/01-Ideas/2026-12-02-warren-buffett-obituary/idea.md`; SHA-256 `ec700dd4c893d7ef1c3fc786a312a58658e5f1f851448ef666e0a5658ca7b951`.
@@ -595,6 +602,14 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Germany considers a €6.7 billion space-defence investment | revision 1 (Brief)
+  - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; no intermediate human approval.
+  - Artifact: `99-Archive/published/2026-12-03-germany-space-defence-investment/02-Briefs/2026-12-03-germany-space-defence-investment/brief.md`; SHA-256 `e150549c3a127b4b854cabe3e285d785d012ad00035438e188e6a0e139d044ce`.
+  - Source snapshot: `99-Archive/published/2026-12-03-germany-space-defence-investment/02-Briefs/2026-12-03-germany-space-defence-investment/sources-brief.json`; SHA-256 `9421c4ca842ef368c70494259cee5620d2da414707c72564e0f2fee8de5aca1e`; 5 sources, 17 quotations.
+  - Checks: `99-Archive/published/2026-12-03-germany-space-defence-investment/02-Briefs/2026-12-03-germany-space-defence-investment/checks/brief/result.json`; YAML, Brief contract, strict evidence, source integrity and fresh production build passed. Internally checked, not human-approved.
+  - Historical next gate SEO is complete; current work is Draft. No intermediate approval pending.
+
+
 - [x] Warren Buffett dies aged 96 | revision 1 (Brief)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/02-Briefs/2026-12-02-warren-buffett-obituary/brief.md`; SHA-256 `d3ba1bb54aa41f5044ef6b31f6ec8682ccf25f1ab609e9733d1751c466d24d2b`.
@@ -1168,6 +1183,13 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Germany considers a €6.7 billion space-defence investment | revision 1 (SEO)
+  - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-03-germany-space-defence-investment/03-SEO/2026-12-03-germany-space-defence-investment/seo.md`; SHA-256 `bc1d945e92429bc1298473eff0298e7d049038c42ea5ce3ae516ee4bb001ab5c`.
+  - Source snapshot: `99-Archive/published/2026-12-03-germany-space-defence-investment/03-SEO/2026-12-03-germany-space-defence-investment/sources-seo.json`; SHA-256 `ad17a58e47d8e79a36e52c1c43e5e53eb80bc4983af88c950729eb6d08424dd8`; 6 sources, 19 quotations.
+  - Checks: `99-Archive/published/2026-12-03-germany-space-defence-investment/03-SEO/2026-12-03-germany-space-defence-investment/checks/seo/result.json`; YAML, SEO contract, strict evidence and fresh production build passed. Historical next gate Draft; no intermediate approval pending.
+
 
 - [x] Warren Buffett dies aged 96 | revision 1 (SEO)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
@@ -1837,6 +1859,12 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Germany considers a €6.7 billion space-defence investment | revision 1 (Draft)
+  - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; internal checks only, not human-approved.
+  - Draft internally checked; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/04-Drafts/2026-12-03-germany-space-defence-investment/draft.md`; SHA-256 `48ffdf91d28924027d49ed9df38ec873f1fee93aae0048453d32ba2d6cc5440c`. Historical checkpoint. Run: `99-Archive/published/2026-12-03-germany-space-defence-investment/01-Ideas/2026-12-03-germany-space-defence-investment/run.md`.
+  - Next: write and check the complete Draft, then continue internally to Creative Edit.
+
 
 - [x] Warren Buffett dies aged 96 | revision 1 (Draft)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
@@ -2629,6 +2657,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Germany’s reported €6.7bn space-defence plan — Creative Edit internally checked
+  - Candidate: `2026-12-03-germany-space-defence-investment`; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/05-Reviews/2026-12-03-germany-space-defence-investment/creative-edit.md`; SHA-256 `b3db4ee2c0d6a35ca936e94b72680d1104e98e30e3c07fc231c60440afe54856`. Historical checkpoint; no human decision pending.
+
 
 - [x] Warren Buffett dies aged 96 | revision 1 (Creative Edit)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
@@ -3436,6 +3468,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Germany’s reported €6.7bn space-defence plan — Proofread internally checked
+  - Candidate: `2026-12-03-germany-space-defence-investment`; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/05-Reviews/2026-12-03-germany-space-defence-investment/proofread.md`; SHA-256 `d4c9b49987c52f3395a6e00f6c49dc5e3010e2b71c702a1331e82b8b0e2c9833`. Historical checkpoint; no human decision pending.
+
+
 - [x] Warren Buffett dies aged 96 | revision 1 (Proofread)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-02-warren-buffett-obituary/05-Reviews/2026-12-02-warren-buffett-obituary/proofread.md`; SHA-256 `08f32e3b70c68bbd40115a4cf983ef836c418ddc615385b8cf97e7c772184c04`; payload `31ba5c95c5abeaa844e13ea633e37efd45ca46eec74a9a82431519ce28cd58a7`; 1040 prose words.
@@ -4235,6 +4271,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Germany’s reported €6.7bn space-defence plan — Design internally checked
+  - Candidate: `2026-12-03-germany-space-defence-investment`; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/06-Design/2026-12-03-germany-space-defence-investment/design.md`; SHA-256 `14b51760dc79b74c712ddff3b3a81b5f5059bdd615bfe3596657888cda93f1a2`. Historical checkpoint; no human decision pending.
+
 
 - [x] Warren Buffett dies aged 96 | revision 1 (Design)
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; internally checked, not human-approved.
@@ -5080,6 +5120,16 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Germany’s reported €6.7bn space-defence plan — published locally, revision 2
+  - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; Sophie approved revision 2 on 2026-12-03.
+  - Public file: `content/news/2026-12-03-germany-space-defence-investment.md`; exact approved payload SHA-256 `1b93d673d67b093774c7ca1de402f41312ad016d44b87fd4245ad0e4c518a844`.
+  - Review snapshot: `99-Archive/published/2026-12-03-germany-space-defence-investment/07-Approval/2026-12-03-germany-space-defence-investment/approval-revision-2-reviewed.md`; SHA-256 `dc81504f27292fb856fbb1d37e6f5d1fdf816ba1838abafda825bdf15c99e06d`.
+  - Decision packet: `99-Archive/published/2026-12-03-germany-space-defence-investment/07-Approval/2026-12-03-germany-space-defence-investment/approval-revision-2.md`; SHA-256 `f9f20f42f8763dcd1a007e60fc6442d7692b63be89e3069f7950091fca12bb0b`.
+  - Archive: `99-Archive/published/2026-12-03-germany-space-defence-investment` (local-only).
+  - Canonical route: https://dadbot.blog/news/germany-space-defence-investment/
+  - Editorial decision closed. GitHub Pages delivery is verified separately in the local release receipt.
+
 
 - [x] Warren Buffett dies aged 96: his life and what follows | revision 2
   - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; approved, published and verified live; archived; task-owned cleanup complete.

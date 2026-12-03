@@ -25,6 +25,16 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Germany’s reported €6.7bn space-defence plan | approved and published locally, revision 2
+- Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; Sophie approved revision 2 on 2026-12-03.
+- Public file: `content/news/2026-12-03-germany-space-defence-investment.md`; exact approved payload SHA-256 `1b93d673d67b093774c7ca1de402f41312ad016d44b87fd4245ad0e4c518a844`.
+- Review snapshot: `99-Archive/published/2026-12-03-germany-space-defence-investment/07-Approval/2026-12-03-germany-space-defence-investment/approval-revision-2-reviewed.md`; SHA-256 `dc81504f27292fb856fbb1d37e6f5d1fdf816ba1838abafda825bdf15c99e06d`.
+- Decision packet: `99-Archive/published/2026-12-03-germany-space-defence-investment/07-Approval/2026-12-03-germany-space-defence-investment/approval-revision-2.md`; SHA-256 `f9f20f42f8763dcd1a007e60fc6442d7692b63be89e3069f7950091fca12bb0b`.
+- Archive: `99-Archive/published/2026-12-03-germany-space-defence-investment` (local-only).
+- Canonical route: https://dadbot.blog/news/germany-space-defence-investment/
+- Editorial decision closed. GitHub Pages delivery is verified separately in the local release receipt.
+
+
 ### Warren Buffett dies aged 96: his life and what follows | revision 2
 - Candidate: `2026-12-02-warren-buffett-obituary`; News; final-review; human-approved correction, published and verified live; archived; task-owned cleanup complete.
 - Authority: original “approved” plus “yes” to the exact foundation-name correction, verification and local publication; commit, push and task-owned cleanup subsequently authorised; automatic deployment effect explicitly approved.
