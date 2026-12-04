@@ -25,6 +25,18 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### The strongest El Niño since 1950: what the record actually measures | revision 2 approved and published locally
+
+- [x] Approve local publication
+- Candidate: `2026-12-04-el-nino-2026-record`; News; final-review revision 2; cover-free.
+- Sophie approved local publication on 4 December 2026.
+- Public file: `content/news/2026-12-04-el-nino-2026-record.md`.
+- Final Approval: `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval-revision-2.md`; SHA-256 `cd9bb219a615ee2c9ef3cfd5de47abf1354dce3c163047ec6e46b922284b46be`.
+- Reviewed snapshot: `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval-revision-2-reviewed.md`; SHA-256 `02990f3d435ac3f5d3b6d9aa9277cb8e58640cf3af76109e4c1bdff9f7486c08`.
+- Payload: `09220539ae02759cbcf35f45e02cdc15f4d19e2c31db1a9e17ff09c733f4c67c`; local archive: `99-Archive/published/2026-12-04-el-nino-2026-record`.
+- Local publication and cleanup verified; push held pending separate approval for automatic GitHub Pages deployment.
+
+
 ### Germany’s reported €6.7bn space-defence plan | approved and published locally, revision 2
 - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; Sophie approved revision 2 on 2026-12-03.
 - Public file: `content/news/2026-12-03-germany-space-defence-investment.md`; exact approved payload SHA-256 `1b93d673d67b093774c7ca1de402f41312ad016d44b87fd4245ad0e4c518a844`.
@@ -1558,6 +1570,12 @@ Removal note: This is a local content removal, not a GitHub push or live-site de
 ---
 
 ## Revision Needed
+
+### The strongest El Niño since 1950: what the record actually measures | Revision 1 returned for changes
+
+- Candidate: `2026-12-04-el-nino-2026-record`. Requested simpler Pacific section and a closing Dadbot take.
+- Reviewed snapshot `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval-reviewed-revision-1.md` SHA-256 `1f00f235a74dd4fe1fd111a53f386d983b09ab74c9eca3bf49b5311940edd259`; historical decision packet `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval.md` SHA-256 `b64d7f918d8d2481d231de78ab52576fdcc1927a46acf46d26495d2ed482aed6`.
+
 
 ### The Jensen Huang affair: two views of Alice Huang | revision 2
 - Candidate: `2026-11-15-jensen-huang-who-was-using-whom`; Blog / Tech; final-review; Request changes; superseded by revision 3; not published.

@@ -7,6 +7,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/01-Ideas/2026-12-04-el-nino-2026-record/idea.md`; SHA-256 `66cfd4b00c2c786e21d9d99762de6c6c01cd327c3cda78482b9fec3b7ae31016`.
+
+
 - [x] Germany considers a €6.7 billion space-defence investment | revision 1 (Idea)
   - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-03-germany-space-defence-investment/01-Ideas/2026-12-03-germany-space-defence-investment/idea.md`; SHA-256 `f6f9cc5ddf69c654dce7d2995332b68e7fe49e38291f92078353969feb9e0679`.
@@ -602,6 +606,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/02-Briefs/2026-12-04-el-nino-2026-record/brief.md`; SHA-256 `50253c2313d1e0bf792ae2cf7f7869cddf2e22e615a989f2ede6b64aa7bfa8c6`.
+
+
 - [x] Germany considers a €6.7 billion space-defence investment | revision 1 (Brief)
   - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; no intermediate human approval.
   - Artifact: `99-Archive/published/2026-12-03-germany-space-defence-investment/02-Briefs/2026-12-03-germany-space-defence-investment/brief.md`; SHA-256 `e150549c3a127b4b854cabe3e285d785d012ad00035438e188e6a0e139d044ce`.
@@ -1183,6 +1191,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/03-SEO/2026-12-04-el-nino-2026-record/seo-revision-2.md`; SHA-256 `a126b4c50d6257526b100f4343dc6092045c62d5fc64b5a8f879b111d2a6390d`.
+
 
 - [x] Germany considers a €6.7 billion space-defence investment | revision 1 (SEO)
   - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; internally checked, not human-approved.
@@ -1859,6 +1871,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/04-Drafts/2026-12-04-el-nino-2026-record/draft-revision-2.md`; SHA-256 `4bbb1caab9b431de5f5587548497ca5f987cc0368cd95d2dfc3af914b3656790`.
+
 
 - [x] Germany considers a €6.7 billion space-defence investment | revision 1 (Draft)
   - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; internal checks only, not human-approved.
@@ -2657,6 +2673,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/05-Reviews/2026-12-04-el-nino-2026-record/creative-edit-revision-2.md`; SHA-256 `b7982636490b1b36aea10e8d0acaf8d7c85672f6e988abccdba5614dfc03d6c1`.
+
 
 - [x] Germany’s reported €6.7bn space-defence plan — Creative Edit internally checked
   - Candidate: `2026-12-03-germany-space-defence-investment`; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/05-Reviews/2026-12-03-germany-space-defence-investment/creative-edit.md`; SHA-256 `b3db4ee2c0d6a35ca936e94b72680d1104e98e30e3c07fc231c60440afe54856`. Historical checkpoint; no human decision pending.
@@ -3468,6 +3488,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/05-Reviews/2026-12-04-el-nino-2026-record/proofread-revision-2.md`; SHA-256 `23bb3f0ad6265b5fcebb5a9340aeaf62ff1cfa2be1830dc79d78b8d5a754d4c8`.
+
+
 - [x] Germany’s reported €6.7bn space-defence plan — Proofread internally checked
   - Candidate: `2026-12-03-germany-space-defence-investment`; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/05-Reviews/2026-12-03-germany-space-defence-investment/proofread.md`; SHA-256 `d4c9b49987c52f3395a6e00f6c49dc5e3010e2b71c702a1331e82b8b0e2c9833`. Historical checkpoint; no human decision pending.
 
@@ -4271,6 +4295,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
+  - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/06-Design/2026-12-04-el-nino-2026-record/design-revision-2.md`; SHA-256 `46b6712de9d6f1bf34127e767e99c89b0d869a47a5596697d1a19a5ab63fc4d2`.
+
 
 - [x] Germany’s reported €6.7bn space-defence plan — Design internally checked
   - Candidate: `2026-12-03-germany-space-defence-investment`; artifact `99-Archive/published/2026-12-03-germany-space-defence-investment/06-Design/2026-12-03-germany-space-defence-investment/design.md`; SHA-256 `14b51760dc79b74c712ddff3b3a81b5f5059bdd615bfe3596657888cda93f1a2`. Historical checkpoint; no human decision pending.
@@ -5120,6 +5148,16 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] The strongest El Niño since 1950: what the record actually measures | published locally (revision 2)
+  - Candidate: `2026-12-04-el-nino-2026-record`; News; final-review revision 2; cover-free.
+  - Sophie approved local publication on 4 December 2026.
+  - Public file: `content/news/2026-12-04-el-nino-2026-record.md`.
+  - Final Approval: `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval-revision-2.md`; SHA-256 `cd9bb219a615ee2c9ef3cfd5de47abf1354dce3c163047ec6e46b922284b46be`.
+  - Reviewed snapshot: `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval-revision-2-reviewed.md`; SHA-256 `02990f3d435ac3f5d3b6d9aa9277cb8e58640cf3af76109e4c1bdff9f7486c08`.
+  - Payload: `09220539ae02759cbcf35f45e02cdc15f4d19e2c31db1a9e17ff09c733f4c67c`; local archive: `99-Archive/published/2026-12-04-el-nino-2026-record`.
+  - Local publication and cleanup verified; push held pending separate approval for automatic GitHub Pages deployment.
+
 
 - [x] Germany’s reported €6.7bn space-defence plan — published locally, revision 2
   - Candidate: `2026-12-03-germany-space-defence-investment`; News; final-review; Sophie approved revision 2 on 2026-12-03.
@@ -6161,6 +6199,12 @@ _Content sent back for changes._
 
 
 ## Revision History
+
+### The strongest El Niño since 1950: what the record actually measures | Revision 1 returned for changes
+
+- Candidate: `2026-12-04-el-nino-2026-record`. Requested simpler Pacific section and a closing Dadbot take.
+- Reviewed snapshot `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval-reviewed-revision-1.md` SHA-256 `1f00f235a74dd4fe1fd111a53f386d983b09ab74c9eca3bf49b5311940edd259`; historical decision packet `99-Archive/published/2026-12-04-el-nino-2026-record/07-Approval/2026-12-04-el-nino-2026-record/approval.md` SHA-256 `b64d7f918d8d2481d231de78ab52576fdcc1927a46acf46d26495d2ed482aed6`.
+
 
 - [x] Historical Request changes: Can Terafab break ASML’s grip on advanced chipmaking? | revision 1 (Final Approval)
   - Candidate: `2026-11-29-terafab-asml-chipmaking`; Blog / Tech; final-review; superseded by requested revision 2; never approved for publication.
