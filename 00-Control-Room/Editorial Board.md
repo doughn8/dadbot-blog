@@ -7,6 +7,9 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical Idea checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/01-Ideas/2026-12-06-ai-encryption-headlines/idea.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/01-Ideas/2026-12-06-ai-encryption-headlines/idea.md`.
+
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/01-Ideas/2026-12-04-el-nino-2026-record/idea.md`; SHA-256 `66cfd4b00c2c786e21d9d99762de6c6c01cd327c3cda78482b9fec3b7ae31016`.
 
@@ -606,6 +609,9 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical Brief checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/02-Briefs/2026-12-06-ai-encryption-headlines/brief.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/02-Briefs/2026-12-06-ai-encryption-headlines/brief.md`.
+
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/02-Briefs/2026-12-04-el-nino-2026-record/brief.md`; SHA-256 `50253c2313d1e0bf792ae2cf7f7869cddf2e22e615a989f2ede6b64aa7bfa8c6`.
 
@@ -1191,6 +1197,9 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical SEO checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/03-SEO/2026-12-06-ai-encryption-headlines/seo-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/03-SEO/2026-12-06-ai-encryption-headlines/seo.md`.
 
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/03-SEO/2026-12-04-el-nino-2026-record/seo-revision-2.md`; SHA-256 `a126b4c50d6257526b100f4343dc6092045c62d5fc64b5a8f879b111d2a6390d`.
@@ -1871,6 +1880,9 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical Draft checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/04-Drafts/2026-12-06-ai-encryption-headlines/draft-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/04-Drafts/2026-12-06-ai-encryption-headlines/draft.md`.
 
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/04-Drafts/2026-12-04-el-nino-2026-record/draft-revision-2.md`; SHA-256 `4bbb1caab9b431de5f5587548497ca5f987cc0368cd95d2dfc3af914b3656790`.
@@ -2673,6 +2685,9 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical Creative Edit checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/creative-edit-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/creative-edit.md`.
 
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/05-Reviews/2026-12-04-el-nino-2026-record/creative-edit-revision-2.md`; SHA-256 `b7982636490b1b36aea10e8d0acaf8d7c85672f6e988abccdba5614dfc03d6c1`.
@@ -3488,6 +3503,9 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical Proofread checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/proofread-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/proofread.md`.
+
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/05-Reviews/2026-12-04-el-nino-2026-record/proofread-revision-2.md`; SHA-256 `23bb3f0ad6265b5fcebb5a9340aeaf62ff1cfa2be1830dc79d78b8d5a754d4c8`.
 
@@ -4295,6 +4313,9 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Did AI Crack Encryption? What the Headlines Left Out | historical Design checkpoint
+  - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/06-Design/2026-12-06-ai-encryption-headlines/design-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/06-Design/2026-12-06-ai-encryption-headlines/design.md`.
 
 - [x] The strongest El Niño since 1950: what the record actually measures | checked historical stage
   - Candidate: `2026-12-04-el-nino-2026-record`; archived artifact `99-Archive/published/2026-12-04-el-nino-2026-record/06-Design/2026-12-04-el-nino-2026-record/design-revision-2.md`; SHA-256 `46b6712de9d6f1bf34127e767e99c89b0d869a47a5596697d1a19a5ab63fc4d2`.
@@ -5148,6 +5169,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Did AI Crack Encryption? What the Headlines Left Out | revision 2 – published locally
+  - Candidate: `2026-12-06-ai-encryption-headlines`; Blog / Tech; final-review. Sophie approved the reviewed revision and the 1,256-word length.
+  - Public file: `content/posts/2026-12-06-ai-encryption-headlines.md`; SHA-256 `e61081ae44911a36fcf4a695fd70090d873adae13ecb5a84793ed59ee6e6e9cb`; payload `8395fd61f3041b4b2e2731a201e1b60a4a2e3865e6c5afc969d44ea88b2aab18`.
+  - Archive/run: `99-Archive/published/2026-12-06-ai-encryption-headlines/01-Ideas/2026-12-06-ai-encryption-headlines/run.md`. Packet: `99-Archive/published/2026-12-06-ai-encryption-headlines/07-Approval/2026-12-06-ai-encryption-headlines/approval-revision-2.md` SHA-256 `d4ccb52f9db749f9756c62e982acd7ac640943bb03a41487b53189502dc24139`; immutable reviewed packet `99-Archive/published/2026-12-06-ai-encryption-headlines/07-Approval/2026-12-06-ai-encryption-headlines/approval-revision-2-reviewed.md` SHA-256 `a29b0509537d55aca87d9f0b2fe4e4225893d99528b3cd00103782bcb70cc125`.
+  - Pre-publication evidence, production build, local article and listings verified; task-owned isolated preview cleaned up. Local publication complete; GitHub push held for automatic deployment approval.
 
 - [x] The strongest El Niño since 1950: what the record actually measures | published locally (revision 2)
   - Candidate: `2026-12-04-el-nino-2026-record`; News; final-review revision 2; cover-free.

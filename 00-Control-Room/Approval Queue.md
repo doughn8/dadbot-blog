@@ -25,6 +25,12 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+- [x] Did AI Crack Encryption? What the Headlines Left Out | revision 2 – published locally
+  - Candidate: `2026-12-06-ai-encryption-headlines`; Blog / Tech; final-review. Sophie approved the reviewed revision and the 1,256-word length.
+  - Public file: `content/posts/2026-12-06-ai-encryption-headlines.md`; SHA-256 `e61081ae44911a36fcf4a695fd70090d873adae13ecb5a84793ed59ee6e6e9cb`; payload `8395fd61f3041b4b2e2731a201e1b60a4a2e3865e6c5afc969d44ea88b2aab18`.
+  - Archive/run: `99-Archive/published/2026-12-06-ai-encryption-headlines/01-Ideas/2026-12-06-ai-encryption-headlines/run.md`. Packet: `99-Archive/published/2026-12-06-ai-encryption-headlines/07-Approval/2026-12-06-ai-encryption-headlines/approval-revision-2.md` SHA-256 `d4ccb52f9db749f9756c62e982acd7ac640943bb03a41487b53189502dc24139`; immutable reviewed packet `99-Archive/published/2026-12-06-ai-encryption-headlines/07-Approval/2026-12-06-ai-encryption-headlines/approval-revision-2-reviewed.md` SHA-256 `a29b0509537d55aca87d9f0b2fe4e4225893d99528b3cd00103782bcb70cc125`.
+  - Pre-publication evidence, production build, local article and listings verified; task-owned isolated preview cleaned up. Local publication complete; GitHub push held for automatic deployment approval.
+
 ### The strongest El Niño since 1950: what the record actually measures | revision 2 approved and published locally
 
 - [x] Approve local publication
