@@ -25,6 +25,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Weekend roundup: A mine shuts and Israel awaits a vote
+
+- Candidate: `2026-12-07-weekend-roundup`; News; final-review.
+- [x] Approved for local publication by Sophie on 2026-12-07; local build verified.
+- Public file: `content/news/2026-12-07-weekend-roundup-7-december-2026.md`. Text-only; no cover.
+- Archive: `99-Archive/published/2026-12-07-weekend-roundup/07-Approval/2026-12-07-weekend-roundup/approval.md`; decision packet SHA-256 `81ef157c0afba048ebc20aed4acf32838817b09ae9b77a86ed5411ce3d916ef0`.
+
+
 - [x] Did AI Crack Encryption? What the Headlines Left Out | revision 2 – published locally
   - Candidate: `2026-12-06-ai-encryption-headlines`; Blog / Tech; final-review. Sophie approved the reviewed revision and the 1,256-word length.
   - Public file: `content/posts/2026-12-06-ai-encryption-headlines.md`; SHA-256 `e61081ae44911a36fcf4a695fd70090d873adae13ecb5a84793ed59ee6e6e9cb`; payload `8395fd61f3041b4b2e2731a201e1b60a4a2e3865e6c5afc969d44ea88b2aab18`.
