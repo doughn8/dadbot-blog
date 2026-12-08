@@ -7,6 +7,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical Ideas checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/01-Ideas/idea.md`; SHA-256 `e7043d433e63296b302bc6015246b863b9b863872e0914450477ec73e57db97f`
+
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical Idea checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/01-Ideas/2026-12-06-ai-encryption-headlines/idea.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/01-Ideas/2026-12-06-ai-encryption-headlines/idea.md`.
 
@@ -609,6 +613,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical Briefing checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/02-Briefs/brief.md`; SHA-256 `31e1e683196a0bb7282bd29051c726f19de30e9fdf0904464f4b9825be7a32f0`
+
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical Brief checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/02-Briefs/2026-12-06-ai-encryption-headlines/brief.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/02-Briefs/2026-12-06-ai-encryption-headlines/brief.md`.
 
@@ -1197,6 +1205,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical SEO checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/03-SEO/seo.md`; SHA-256 `7761bc962c8abe1a3c1894f81450b7f1911bd06c1d8b42e3ecb71472a45a42de`
 
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical SEO checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/03-SEO/2026-12-06-ai-encryption-headlines/seo-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/03-SEO/2026-12-06-ai-encryption-headlines/seo.md`.
@@ -1880,6 +1892,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical Drafting checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/04-Drafts/draft.md`; SHA-256 `9be8b4836b1f2643198025fef774cfc988fdfba71527bdb80d7d8d1a1c3caa42`
 
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical Draft checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/04-Drafts/2026-12-06-ai-encryption-headlines/draft-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/04-Drafts/2026-12-06-ai-encryption-headlines/draft.md`.
@@ -2685,6 +2701,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical Creative Edit checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/05-Reviews/creative-edit.md`; SHA-256 `2b16b892aefbefb87ec7e8e004395115d9d9085d2cbd7bde13ee3922b5d16980`
 
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical Creative Edit checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/creative-edit-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/creative-edit.md`.
@@ -3503,6 +3523,10 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical Proofreading checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/05-Reviews/proofread.md`; SHA-256 `6619d9c2e7fc50578469eba2c1aa970ff94c51e4683cabfae6efebb31420c876`
+
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical Proofread checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/proofread-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/05-Reviews/2026-12-06-ai-encryption-headlines/proofread.md`.
 
@@ -4313,6 +4337,10 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Historical Design checkpoint. Completed; no action required.
+  - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/06-Design/design.md`; SHA-256 `4433daab6296fb5901473130705ea4966d0332b57f70f0e379fbb6bdd7e84165`
 
 - [x] Did AI Crack Encryption? What the Headlines Left Out | historical Design checkpoint
   - Candidate: `2026-12-06-ai-encryption-headlines`; locally published; no approval pending. Retained checked artifact: `99-Archive/published/2026-12-06-ai-encryption-headlines/06-Design/2026-12-06-ai-encryption-headlines/design-revision-2.md`. Original revision: `99-Archive/published/2026-12-06-ai-encryption-headlines/06-Design/2026-12-06-ai-encryption-headlines/design.md`.
@@ -5169,6 +5197,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 2)
+  - Final Approval: Approve; 991-word length accepted. Published locally.
+  - Public file: `content/news/2026-12-08-roman-space-telescope-first-images.md`
+  - Packet: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/07-Approval/approval-revision-2.md`; SHA-256 `b567acc8b9a1e4fa0b65760cdad87d2630f8f4a78ed9ddebee310711c333ac25`
+  - Reviewed snapshot SHA-256: `8b3e24489b11c321357d3e54328a91f3425d334a398826d826a7f5b32b98c363`; payload SHA-256: `0e97367a77586f24a640532315ec864059d39f9f847f3f3b45a7fccce9c7c2ac`
+  - Archive: `99-Archive/published/2026-12-08-roman-space-telescope-first-images`. No remaining editorial action.
 
 - [x] 2026-12-07 — Weekend roundup: A mine shuts and Israel awaits a vote | News | candidate `2026-12-07-weekend-roundup`
   - Locally published: `content/news/2026-12-07-weekend-roundup-7-december-2026.md`. Approved by Sophie on 2026-12-07. Archive: `99-Archive/published/2026-12-07-weekend-roundup/07-Approval/2026-12-07-weekend-roundup/approval.md`. Decision packet SHA-256 `81ef157c0afba048ebc20aed4acf32838817b09ae9b77a86ed5411ce3d916ef0`.
@@ -6230,6 +6265,9 @@ _Content sent back for changes._
 
 
 ## Revision History
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Request changes; historical reviewed packet `99-Archive/published/2026-12-08-roman-space-telescope-first-images/01-Ideas/audit/revision-2/reviewed-revision-1.md`. Superseded by approved revision 2.
 
 ### The strongest El Niño since 1950: what the record actually measures | Revision 1 returned for changes
 

@@ -25,6 +25,13 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 2)
+  - Final Approval: Approve; 991-word length accepted. Published locally.
+  - Public file: `content/news/2026-12-08-roman-space-telescope-first-images.md`
+  - Packet: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/07-Approval/approval-revision-2.md`; SHA-256 `b567acc8b9a1e4fa0b65760cdad87d2630f8f4a78ed9ddebee310711c333ac25`
+  - Reviewed snapshot SHA-256: `8b3e24489b11c321357d3e54328a91f3425d334a398826d826a7f5b32b98c363`; payload SHA-256: `0e97367a77586f24a640532315ec864059d39f9f847f3f3b45a7fccce9c7c2ac`
+  - Archive: `99-Archive/published/2026-12-08-roman-space-telescope-first-images`. No remaining editorial action.
+
 ### Weekend roundup: A mine shuts and Israel awaits a vote
 
 - Candidate: `2026-12-07-weekend-roundup`; News; final-review.
@@ -1707,6 +1714,9 @@ Sophie notes: Discarded locally on 2026-07-08.
 
 
 ## Revision History
+
+- [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
+  - Request changes; historical reviewed packet `99-Archive/published/2026-12-08-roman-space-telescope-first-images/01-Ideas/audit/revision-2/reviewed-revision-1.md`. Superseded by approved revision 2.
 
 ### Historical revision 1: Can Terafab break ASML’s grip on advanced chipmaking? | revision 1
 
