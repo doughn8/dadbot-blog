@@ -55,10 +55,6 @@ Selecting a place saves it for later weather requests. This avoids future automa
 
 ipapi.co is operated by a US company; Open-Meteo is operated from Switzerland. Their own published policies describe how they handle information: [ipapi privacy policy](https://ipapi.co/privacy/) and [Open-Meteo terms and privacy](https://open-meteo.com/en/terms).
 
-### Externally hosted book cover
-
-The *Fahrenheit 451* cover on the homepage, Books listing and review loads directly from **covers.openlibrary.org**, a service of the Internet Archive. When your browser requests the image, the provider receives your IP address and technical request information needed to deliver it. This request does not require clicking the cover. Dadbot does not receive the provider’s access logs. See the [Internet Archive privacy policy](https://archive.org/about/terms.php#privacy).
-
 ### Radio directory and streams
 
 Opening the Radio desk requests directory information from **de1.api.radio-browser.info**. The directory receives your IP address and the requested search or filter information. Country and language lists may be reused from browser storage.
