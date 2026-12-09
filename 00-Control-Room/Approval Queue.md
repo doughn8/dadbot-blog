@@ -25,6 +25,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Final Approval: Approve. Published locally.
+  - Public file: `content/news/2026-12-09-trump-fed-rate-decision.md`
+  - Packet: `99-Archive/published/2026-12-09-trump-fed-rate-decision/07-Approval/2026-12-09-trump-fed-rate-decision/approval.md`; SHA-256 `160a8021d09cd00736c37e19004ab0007352bee640a8229b045cff5c03e02360`
+  - Reviewed snapshot SHA-256: `046bc9884f9a75a2b566d5bd87d945f622d0b4f8396b5fea911321a7144638d7`; payload SHA-256: `00f023d4d30fd944c577cc83034c5691be783ee4c2d7237466b4c24c78922f1c`
+  - Archive: `99-Archive/published/2026-12-09-trump-fed-rate-decision`. No remaining editorial action.
+
+
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 2)
   - Final Approval: Approve; 991-word length accepted. Published locally.
   - Public file: `content/news/2026-12-08-roman-space-telescope-first-images.md`

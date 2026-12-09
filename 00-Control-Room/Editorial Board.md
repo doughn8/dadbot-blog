@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical Ideas checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/01-Ideas/2026-12-09-trump-fed-rate-decision/idea.md`; SHA-256 `9edc5d9ec58cff50dd468a825447654badb05c10322323fcd9555f1cddf5def6`.
+
+
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical Ideas checkpoint. Completed; no action required.
   - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/01-Ideas/idea.md`; SHA-256 `e7043d433e63296b302bc6015246b863b9b863872e0914450477ec73e57db97f`
@@ -613,6 +618,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical Briefing checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/02-Briefs/2026-12-09-trump-fed-rate-decision/brief.md`; SHA-256 `e57dac7138bba3b582a026766003ca6de880d90bc7fd0950313d7664a6844e10`.
+
+
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical Briefing checkpoint. Completed; no action required.
   - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/02-Briefs/brief.md`; SHA-256 `31e1e683196a0bb7282bd29051c726f19de30e9fdf0904464f4b9825be7a32f0`
@@ -1205,6 +1215,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical SEO checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/03-SEO/2026-12-09-trump-fed-rate-decision/seo.md`; SHA-256 `cf774e05d1e7f651d416b57e277f9598e08c33f9e297fb1440f7d605ad05536c`.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical SEO checkpoint. Completed; no action required.
@@ -1892,6 +1907,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical Drafting checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/04-Drafts/2026-12-09-trump-fed-rate-decision/draft.md`; SHA-256 `c1ecbb15a91415831efc7d7579115eea08437477f68842322ec43d51621e976c`.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical Drafting checkpoint. Completed; no action required.
@@ -2701,6 +2721,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical Creative Edit checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/05-Reviews/2026-12-09-trump-fed-rate-decision/creative-edit.md`; SHA-256 `fbdd5cb04c51a0d221ed93853ef63a1466e5dc0a4bda1e952149d2c4450e9adb`.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical Creative Edit checkpoint. Completed; no action required.
@@ -3523,6 +3548,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical Proofreading checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/05-Reviews/2026-12-09-trump-fed-rate-decision/proofread.md`; SHA-256 `eea4060a02645ece30056adc6ea6df0f151246fdc7cc77dc56123f030b861df5`.
+
+
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical Proofreading checkpoint. Completed; no action required.
   - Artifact: `99-Archive/published/2026-12-08-roman-space-telescope-first-images/05-Reviews/proofread.md`; SHA-256 `6619d9c2e7fc50578469eba2c1aa970ff94c51e4683cabfae6efebb31420c876`
@@ -4337,6 +4367,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Historical Design checkpoint; no action required.
+  - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/06-Design/2026-12-09-trump-fed-rate-decision/design.md`; SHA-256 `ec778c6c1a49ee6acab6815cb50a365645d4c5b04a1b2032ad87cb3cb8f7c750`.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Historical Design checkpoint. Completed; no action required.
@@ -5197,6 +5232,14 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
+  - Final Approval: Approve. Published locally.
+  - Public file: `content/news/2026-12-09-trump-fed-rate-decision.md`
+  - Packet: `99-Archive/published/2026-12-09-trump-fed-rate-decision/07-Approval/2026-12-09-trump-fed-rate-decision/approval.md`; SHA-256 `160a8021d09cd00736c37e19004ab0007352bee640a8229b045cff5c03e02360`
+  - Reviewed snapshot SHA-256: `046bc9884f9a75a2b566d5bd87d945f622d0b4f8396b5fea911321a7144638d7`; payload SHA-256: `00f023d4d30fd944c577cc83034c5691be783ee4c2d7237466b4c24c78922f1c`
+  - Archive: `99-Archive/published/2026-12-09-trump-fed-rate-decision`. No remaining editorial action.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 2)
   - Final Approval: Approve; 991-word length accepted. Published locally.
