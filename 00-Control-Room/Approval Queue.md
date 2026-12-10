@@ -25,6 +25,13 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
+  - Final decision: Approve. Sophie approved local publication on 2026-12-10. Text-led News, no cover.
+  - Public file: `content/news/2026-12-10-afd-saxony-anhalt-first-state-government.md`. Local route: `http://127.0.0.1:1313/news/afd-saxony-anhalt-first-state-government/`.
+  - Archive: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government`. Decision packet: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-2.md`; SHA-256 `3324e428a80a4f10c75f3e0be320488538a47f6f3f525a00ce542ce16dfcfcb1`.
+  - Reviewed snapshot: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-2-reviewed.md`; SHA-256 `dc1df3ac4dc69efea1fe1949eab83e1ef447c9cccb5acfff2370393b582fd754`. Article SHA-256 `aeb108c1c2cbd7fa02e0aaecfda2b99c0f6e49e1507104d41b7b82f06025b683`. No commit, push or deployment.
+
+
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Final Approval: Approve. Published locally.
   - Public file: `content/news/2026-12-09-trump-fed-rate-decision.md`
@@ -1722,6 +1729,10 @@ Sophie notes: Discarded locally on 2026-07-08.
 
 
 ## Revision History
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Historical final decision: Request changes. Reviewed snapshot `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-1-reviewed.md`; reviewed packet SHA-256 `829fb7d973ef4e69b13feb3c77c0da3987c4274e410a551301c6e3b0a01519a1`. Decision-bearing packet SHA-256 `bb12ef69912665a5c29b37a46acb648ab59b17acc663a7cf204d3d348d32ac29`.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Request changes; historical reviewed packet `99-Archive/published/2026-12-08-roman-space-telescope-first-images/01-Ideas/audit/revision-2/reviewed-revision-1.md`. Superseded by approved revision 2.

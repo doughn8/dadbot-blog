@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Idea checked internally (historical; locally published); Idea → Brief is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/01-Ideas/2026-12-10-afd-saxony-anhalt-first-state-government/idea.md`; SHA-256 `094d4a7417f566f34ea483d979619a29c72a4e8a77f64bbbd660f74adef0fcc2`.
+
+
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical Ideas checkpoint; no action required.
   - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/01-Ideas/2026-12-09-trump-fed-rate-decision/idea.md`; SHA-256 `9edc5d9ec58cff50dd468a825447654badb05c10322323fcd9555f1cddf5def6`.
@@ -618,6 +623,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Brief checked internally (historical; locally published); Brief → SEO is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/02-Briefs/2026-12-10-afd-saxony-anhalt-first-state-government/brief.md`; SHA-256 `a6b9b47021f981e68735ffde25ca510d15dec720cb6273df7648f605448abbe2`.
+
+
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical Briefing checkpoint; no action required.
   - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/02-Briefs/2026-12-09-trump-fed-rate-decision/brief.md`; SHA-256 `e57dac7138bba3b582a026766003ca6de880d90bc7fd0950313d7664a6844e10`.
@@ -1215,6 +1225,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - SEO checked internally (historical; locally published); SEO → Draft is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/03-SEO/2026-12-10-afd-saxony-anhalt-first-state-government/seo.md`; SHA-256 `98466127bb075897092d82db6129dc903f8117fd1a4711b539301515c3baa4c7`.
+
 
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical SEO checkpoint; no action required.
@@ -1907,6 +1922,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Draft checked internally (historical; locally published); Draft → Creative Edit is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/04-Drafts/2026-12-10-afd-saxony-anhalt-first-state-government/draft.md`; SHA-256 `9dfa1b69285843d3770d71b93ee8976503859b7167eaaf6f1cc9f1e28f12f458`.
+
 
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical Drafting checkpoint; no action required.
@@ -2721,6 +2741,15 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
+  - Creative Edit revision 2 checked internally (historical; locally published). Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/05-Reviews/2026-12-10-afd-saxony-anhalt-first-state-government/creative-edit-revision-2.md`; SHA-256 `a4ffb4348ec9340c27b86997adf11d97ae2ee0d53b35811fcbd5d7047a34a694`.
+
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Creative Edit checked internally (historical; locally published); Creative Edit → Proofread is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/05-Reviews/2026-12-10-afd-saxony-anhalt-first-state-government/creative-edit.md`; SHA-256 `ca1817ce1150cfea18708660559b28352a97aaa421694d2d68453f2af7524936`.
+
 
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical Creative Edit checkpoint; no action required.
@@ -3548,6 +3577,15 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
+  - Proofreading revision 2 checked internally (historical; locally published). Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/05-Reviews/2026-12-10-afd-saxony-anhalt-first-state-government/proofread-revision-2.md`; SHA-256 `54322cb5d93641e4fea2052658b374f2431a9a10edf9647272de5c205c4bbc36`.
+
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Proofread checked internally (historical; locally published); Proofread → Design is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/05-Reviews/2026-12-10-afd-saxony-anhalt-first-state-government/proofread.md`; SHA-256 `4681bee5ffc1096ebce429778482ac00687d7629d83423936db88ae12705a13a`.
+
+
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical Proofreading checkpoint; no action required.
   - Artifact: `99-Archive/published/2026-12-09-trump-fed-rate-decision/05-Reviews/2026-12-09-trump-fed-rate-decision/proofread.md`; SHA-256 `eea4060a02645ece30056adc6ea6df0f151246fdc7cc77dc56123f030b861df5`.
@@ -4367,6 +4405,15 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
+  - Design revision 2 checked internally (historical; locally published). Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/06-Design/2026-12-10-afd-saxony-anhalt-first-state-government/design-revision-2.md`; SHA-256 `93887ca51b145d4efe3204e3c57b97e555597dc6cbfe8675f457d4ebe9c3ab71`.
+
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Design checked internally (historical; locally published); Design → Final Approval is an internal transition.
+  - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/06-Design/2026-12-10-afd-saxony-anhalt-first-state-government/design.md`; SHA-256 `c4ed571930245e3fe8bfc9eb30cf7ecec412f83955e53803881639bdff18e7be`.
+
 
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Historical Design checkpoint; no action required.
@@ -5232,6 +5279,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
+  - Final decision: Approve. Sophie approved local publication on 2026-12-10. Text-led News, no cover.
+  - Public file: `content/news/2026-12-10-afd-saxony-anhalt-first-state-government.md`. Local route: `http://127.0.0.1:1313/news/afd-saxony-anhalt-first-state-government/`.
+  - Archive: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government`. Decision packet: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-2.md`; SHA-256 `3324e428a80a4f10c75f3e0be320488538a47f6f3f525a00ce542ce16dfcfcb1`.
+  - Reviewed snapshot: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-2-reviewed.md`; SHA-256 `dc1df3ac4dc69efea1fe1949eab83e1ef447c9cccb5acfff2370393b582fd754`. Article SHA-256 `aeb108c1c2cbd7fa02e0aaecfda2b99c0f6e49e1507104d41b7b82f06025b683`. No commit, push or deployment.
+
 
 - [x] Trump wants lower rates. What will the Fed decide? (`2026-12-09-trump-fed-rate-decision`, revision 1)
   - Final Approval: Approve. Published locally.
@@ -6308,6 +6362,10 @@ _Content sent back for changes._
 
 
 ## Revision History
+
+- [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
+  - Historical final decision: Request changes. Reviewed snapshot `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-1-reviewed.md`; reviewed packet SHA-256 `829fb7d973ef4e69b13feb3c77c0da3987c4274e410a551301c6e3b0a01519a1`. Decision-bearing packet SHA-256 `bb12ef69912665a5c29b37a46acb648ab59b17acc663a7cf204d3d348d32ac29`.
+
 
 - [x] NASA releases Roman’s first images. Here’s what the telescope can do (`2026-12-08-roman-space-telescope-first-images`, revision 1)
   - Request changes; historical reviewed packet `99-Archive/published/2026-12-08-roman-space-telescope-first-images/01-Ideas/audit/revision-2/reviewed-revision-1.md`. Superseded by approved revision 2.
