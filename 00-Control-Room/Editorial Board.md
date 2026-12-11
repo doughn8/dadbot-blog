@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Idea checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/01-Ideas/2026-12-11-cyprus-crossings/idea.md`; original checkpoint SHA-256 `af7dd85aae2aafd2d4a88fb43b593e48f78b02a634682516222562b634236631`.
+
+
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
   - Idea checked internally (historical; locally published); Idea → Brief is an internal transition.
   - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/01-Ideas/2026-12-10-afd-saxony-anhalt-first-state-government/idea.md`; SHA-256 `094d4a7417f566f34ea483d979619a29c72a4e8a77f64bbbd660f74adef0fcc2`.
@@ -623,6 +628,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Brief checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/02-Briefs/2026-12-11-cyprus-crossings/brief.md`; original checkpoint SHA-256 `bff61d2415dd8b241bf56859619fb288279ef530b9cd49cb04e99d5d7ed517d1`.
+
+
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
   - Brief checked internally (historical; locally published); Brief → SEO is an internal transition.
   - Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/02-Briefs/2026-12-10-afd-saxony-anhalt-first-state-government/brief.md`; SHA-256 `a6b9b47021f981e68735ffde25ca510d15dec720cb6273df7648f605448abbe2`.
@@ -1225,6 +1235,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical SEO checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/03-SEO/2026-12-11-cyprus-crossings/seo.md`; original checkpoint SHA-256 `60378c2e8694f3eb1ce8652defc66036dcd8fe3df9875397768211040ff8aede`.
+
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
   - SEO checked internally (historical; locally published); SEO → Draft is an internal transition.
@@ -1922,6 +1937,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Draft checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/04-Drafts/2026-12-11-cyprus-crossings/draft.md`; original checkpoint SHA-256 `d880761627e7f1911ef9032f89008ddf70f7097d6fe128dd7b87b08cfc770989`.
+
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
   - Draft checked internally (historical; locally published); Draft → Creative Edit is an internal transition.
@@ -2741,6 +2761,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Creative Edit checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/05-Reviews/2026-12-11-cyprus-crossings/creative-edit.md`; original checkpoint SHA-256 `78c9dfc02ff4747ed9023ec2c592a7f423c1be6b715469192d5ffce6b6b3e94f`.
+
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
   - Creative Edit revision 2 checked internally (historical; locally published). Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/05-Reviews/2026-12-10-afd-saxony-anhalt-first-state-government/creative-edit-revision-2.md`; SHA-256 `a4ffb4348ec9340c27b86997adf11d97ae2ee0d53b35811fcbd5d7047a34a694`.
@@ -3577,6 +3602,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Proofread checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/05-Reviews/2026-12-11-cyprus-crossings/proofread.md`; original checkpoint SHA-256 `2a7f4649b7dc1304c22e9c2b6ba2c43d350bd7911aba9c706a7f6075eaf72b59`.
+
+
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
   - Proofreading revision 2 checked internally (historical; locally published). Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/05-Reviews/2026-12-10-afd-saxony-anhalt-first-state-government/proofread-revision-2.md`; SHA-256 `54322cb5d93641e4fea2052658b374f2431a9a10edf9647272de5c205c4bbc36`.
 
@@ -4405,6 +4435,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Design checkpoint)
+  - Internally checked; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/06-Design/2026-12-11-cyprus-crossings/design.md`; original checkpoint SHA-256 `0c88993a7a8929284b566018868951c52444a8a6e779d88a3ba018efb2aba6f1`.
+
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
   - Design revision 2 checked internally (historical; locally published). Artifact: `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/06-Design/2026-12-10-afd-saxony-anhalt-first-state-government/design-revision-2.md`; SHA-256 `93887ca51b145d4efe3204e3c57b97e555597dc6cbfe8675f457d4ebe9c3ab71`.
@@ -5279,6 +5314,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1)
+  - Published locally; no editorial action pending.
+  - Public file: `content/news/2026-12-11-cyprus-crossings.md`; SHA-256 `d7cf1620a0b95cb6b40a0441b705d511c4cd7af9f4b90e798e59db7cb509eecf`.
+  - Reviewed payload `be2f131017ad84b7fcb5d23c2785f0b2dcef0a6efb5513e217c0b0e15e6f4f20`; approval `99-Archive/published/2026-12-11-cyprus-crossings/07-Approval/2026-12-11-cyprus-crossings/approval.md` SHA-256 `fec0574fd4852841f1fcd31d92bf908ea73d856699266a5e94dd84e8225d93f3`.
+  - Archive: `99-Archive/published/2026-12-11-cyprus-crossings`.
+
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
   - Final decision: Approve. Sophie approved local publication on 2026-12-10. Text-led News, no cover.

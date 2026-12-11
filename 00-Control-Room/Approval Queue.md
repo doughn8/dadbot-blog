@@ -25,6 +25,15 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Where Cyprus plans to open new crossings | Revision 1 approved and published locally
+
+- Candidate: `2026-12-11-cyprus-crossings`. Sophie approved local publication on the 11th of December 2026.
+- Public file: `content/news/2026-12-11-cyprus-crossings.md`; SHA-256 `d7cf1620a0b95cb6b40a0441b705d511c4cd7af9f4b90e798e59db7cb509eecf`.
+- Actionable approval: `99-Archive/published/2026-12-11-cyprus-crossings/07-Approval/2026-12-11-cyprus-crossings/approval.md`; SHA-256 `fec0574fd4852841f1fcd31d92bf908ea73d856699266a5e94dd84e8225d93f3`. Immutable reviewed packet: `99-Archive/published/2026-12-11-cyprus-crossings/07-Approval/2026-12-11-cyprus-crossings/approval-revision-1-reviewed.md`; SHA-256 `272b4e656bdd264c02584c6d4b0163a981aa73ca0610483ca9414c27a5fcd74e`.
+- Approved payload SHA-256 `be2f131017ad84b7fcb5d23c2785f0b2dcef0a6efb5513e217c0b0e15e6f4f20`. Run: `99-Archive/published/2026-12-11-cyprus-crossings/01-Ideas/2026-12-11-cyprus-crossings/run.md`.
+- Editorial disposition: published locally. Git release and deployment are separate.
+
+
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 2)
   - Final decision: Approve. Sophie approved local publication on 2026-12-10. Text-led News, no cover.
   - Public file: `content/news/2026-12-10-afd-saxony-anhalt-first-state-government.md`. Local route: `http://127.0.0.1:1313/news/afd-saxony-anhalt-first-state-government/`.
