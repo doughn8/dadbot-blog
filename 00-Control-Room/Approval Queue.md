@@ -25,6 +25,13 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 published locally
+
+- Candidate `2026-12-14-hbo-harry-potter-preview`; approved by Sophie on 2026-12-14 for local publication only.
+- Public file `content/posts/2026-12-14-hbo-harry-potter-preview.md`; normal checkout preview http://127.0.0.1:1313/posts/hbo-harry-potter-preview/?published=3#dadbot-take.
+- Current packet `99-Archive/published/2026-12-14-hbo-harry-potter-preview/07-Approval/approval-revision-3.md` SHA-256 `b5676c879dcebedab5cc2d02c5ab590073391125fe11f849dc2f98a66f380254`; exact reviewed packet `99-Archive/published/2026-12-14-hbo-harry-potter-preview/07-Approval/approval-revision-3-reviewed.md` SHA-256 `254e10a66a1dbaad90cd0d04da04eb8d83c97611301a534de4f3e50837f4d6be`; payload `313055b05d8d14fce0a88590f61ca75f1eed00c2d6bdcbfab154797f0211fd9a`.
+- Verification `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/local-publish`. GitHub and live unchanged.
+
 ### Weekend roundup: Barič after the blasts, and a heat map of Earth | Revision 1 approved and published locally
 
 - Candidate: `2026-12-14-weekend-roundup`.
@@ -1746,6 +1753,10 @@ Sophie notes: Discarded locally on 2026-07-08.
 
 
 ## Revision History
+
+- HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 superseded: **Request changes**. Reviewed packet `31519ca1cc47d3150db97dd2557a66641bfb84b351089489ad4f23d60edd915d`; reviewed payload `805be99d28ef88cae312bd115191b69a308ba62fbf75aa9b05342486aa4f892a`. Revision 3 merges the closing sections.
+
+- HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 superseded: **Request changes**. Reviewed packet `5301cf0e13f06b493d3aee95cd3f8c2ebcb8e2356f8ad77f3d74ef802f400c02`; reviewed payload `cc5ec023a1a80c0d983d18ca8735eb4615b643187569b518db173308a95affab`. Revision 2 is the current editorial work.
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
   - Historical final decision: Request changes. Reviewed snapshot `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-1-reviewed.md`; reviewed packet SHA-256 `829fb7d973ef4e69b13feb3c77c0da3987c4274e410a551301c6e3b0a01519a1`. Decision-bearing packet SHA-256 `bb12ef69912665a5c29b37a46acb648ab59b17acc663a7cf204d3d348d32ac29`.

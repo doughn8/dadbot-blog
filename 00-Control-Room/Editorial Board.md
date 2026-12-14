@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Idea)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Idea → Brief is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/idea.md`; SHA-256 `bf60341bf3eb6504cb1dca0f8cc871ec5a9f2f4f0d788e153e0a7910ba4d3f9a`. Ledger SHA-256 `2c4d55c3c384533a93963bdadd81094392f986767a0c35d53e8b9323a7f8e9d1`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/idea/result.json`.
+
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (idea)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/idea.md`; SHA-256 `e6b3f85296e08d64bdb0b5e967aea78426e97527d1e7f9852def9952321263bd`. Ledger SHA-256 `780d34df0b4ecbb9db0cf658cfcff7ba3eb2c8a43ef5123ec370282118fdfbfe`.
@@ -633,6 +638,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Brief)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Brief → SEO is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/02-Briefs/brief.md`; SHA-256 `2b37258061b00ad67f0139808cda9d34860c0f5208c5b683b990f0d3761febeb`. Ledger SHA-256 `2c4d55c3c384533a93963bdadd81094392f986767a0c35d53e8b9323a7f8e9d1`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/brief/result.json`.
+
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (brief)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/02-Briefs/2026-12-14-weekend-roundup/brief.md`; SHA-256 `3ebfad8306c8e50e7394fa3319815786908fbfad302fbd5b13cdca5edde4c94d`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
@@ -1245,6 +1255,14 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (SEO)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/03-SEO/seo-revision-3.md` SHA-256 `cf4d73dbb3b0d35e5374542316d18d5a43756824c23d57b663e4dcd44724206a`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/seo/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (SEO)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. SEO → Draft is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/03-SEO/seo.md`; SHA-256 `e92c4d48a9c2c718345ca713f84840fad7715455296f9f5d4874d102ddb69cdf`. Ledger SHA-256 `2c4d55c3c384533a93963bdadd81094392f986767a0c35d53e8b9323a7f8e9d1`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/seo/result.json`.
 
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (seo)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
@@ -1952,6 +1970,14 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Draft)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/04-Drafts/draft-revision-3.md` SHA-256 `67ae4bbcd6777708eb75e287718ee3ffd5085dc351dd1880b6628ad6420ee141`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/draft/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Draft)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Draft → Creative Edit is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/04-Drafts/draft.md`; SHA-256 `f1bef92f7a859fabfca3dbced3f6516f92e29ecb3d0674d0ee8b51a4dc383639`. Ledger SHA-256 `6a89c62f4adcbd4ab5d56b76d77561e38a8bf699257ab66b5eeec19588d0886a`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/draft/result.json`.
 
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (draft)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
@@ -2781,6 +2807,17 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Creative Edit)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/creative-edit-revision-3.md` SHA-256 `50adb35b0023746c7d5b481dbad4881a62b4adddc39080d93358c5b51351f905`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/creative-edit/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 (Creative Edit)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/creative-edit-revision-2.md` SHA-256 `c3aa4283af34d137d4b9752671b577e874acabb679d19e7fde31d8a2443c1470`. Payload `2c344c5e8ff36ba073b15855f373a070d0adc477762f4e193986417b46fc3140`; results `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-2/checks/creative-edit/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Creative Edit)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Creative Edit → Proofread is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/creative-edit.md`; SHA-256 `99c5ef812982836ca934458787eed5c30a6c95d111b25d8c97293b6b6ca9e40b`. Ledger SHA-256 `6a89c62f4adcbd4ab5d56b76d77561e38a8bf699257ab66b5eeec19588d0886a`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/creative-edit/result.json`.
 
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (creative-edit)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
@@ -3627,6 +3664,17 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Proofread)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/proofread-revision-3.md` SHA-256 `3a8c8149a52c29dd728909f69dc7bb58876173bdd2995a47cc156a9b17d8e8de`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/proofread/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 (Proofread)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/proofread-revision-2.md` SHA-256 `a7458d8501b4ef807f224bc8f6ae4230caf68e09e6ea859c748adcb9c8586da5`. Payload `805be99d28ef88cae312bd115191b69a308ba62fbf75aa9b05342486aa4f892a`; results `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-2/checks/proofread/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Proofread)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Proofread → Design is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/proofread.md`; SHA-256 `2715790b50937a259726b0b66ecc4434a5da1a998274c0e4480e1e8e7eba89d5`. Ledger SHA-256 `6a89c62f4adcbd4ab5d56b76d77561e38a8bf699257ab66b5eeec19588d0886a`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/proofread/result.json`.
+
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (proofread)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/05-Reviews/2026-12-14-weekend-roundup/proofread.md`; SHA-256 `1f1235ba58c22e5830485a28138f4a9b182c495dc27d855fff8ae45f30035c67`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
@@ -4465,6 +4513,17 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Design)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/06-Design/design-revision-3.md` SHA-256 `234fc580e738621775d9e2c44f64b422fab2c1748f7267785c69320b6b67eb05`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/design/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 (Design)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/06-Design/design-revision-2.md` SHA-256 `96b630002bfdd74b0e3ab412efb458d824a15eaff9f9cd68819dbc21e3e62ff6`. Payload `805be99d28ef88cae312bd115191b69a308ba62fbf75aa9b05342486aa4f892a`; results `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-2/checks/design/result.json`.
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Design)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Design → Final Approval is an internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/06-Design/design.md`; SHA-256 `caf790afc4d004d316219cd4e3fb00f7d153d4821b2df842079591666cf80c4c`. Ledger SHA-256 `6a89c62f4adcbd4ab5d56b76d77561e38a8bf699257ab66b5eeec19588d0886a`.
+  - Run: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/run.md`; checks: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/checks/design/result.json`.
 
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (design)
   - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
@@ -5349,6 +5408,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (published locally)
+  - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog. Sophie approved local publication on 2026-12-14; short length accepted. No commit, push or deploy.
+  - Article `content/posts/2026-12-14-hbo-harry-potter-preview.md`; payload `313055b05d8d14fce0a88590f61ca75f1eed00c2d6bdcbfab154797f0211fd9a`. Archive `99-Archive/published/2026-12-14-hbo-harry-potter-preview`.
+  - Current decision packet `99-Archive/published/2026-12-14-hbo-harry-potter-preview/07-Approval/approval-revision-3.md` SHA-256 `b5676c879dcebedab5cc2d02c5ab590073391125fe11f849dc2f98a66f380254`; exact reviewed packet `99-Archive/published/2026-12-14-hbo-harry-potter-preview/07-Approval/approval-revision-3-reviewed.md` SHA-256 `254e10a66a1dbaad90cd0d04da04eb8d83c97611301a534de4f3e50837f4d6be`.
+  - Normal checkout preview: http://127.0.0.1:1313/posts/hbo-harry-potter-preview/?published=3#dadbot-take. Build and HTTP receipts `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/local-publish`.
 
 - [x] Weekend roundup: Barič after the blasts, and a heat map of Earth (`2026-12-14-weekend-roundup`, revision 1)
   - Published locally.
@@ -6446,6 +6511,10 @@ _Content sent back for changes._
 
 
 ## Revision History
+
+- HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 superseded: **Request changes**. Reviewed packet `31519ca1cc47d3150db97dd2557a66641bfb84b351089489ad4f23d60edd915d`; reviewed payload `805be99d28ef88cae312bd115191b69a308ba62fbf75aa9b05342486aa4f892a`. Revision 3 merges the closing sections.
+
+- HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 superseded: **Request changes**. Reviewed packet `5301cf0e13f06b493d3aee95cd3f8c2ebcb8e2356f8ad77f3d74ef802f400c02`; reviewed payload `cc5ec023a1a80c0d983d18ca8735eb4615b643187569b518db173308a95affab`. Revision 2 is the current editorial work.
 
 - [x] Germany’s far-right AfD takes power in a state for the first time (`2026-12-10-afd-saxony-anhalt-first-state-government`, revision 1)
   - Historical final decision: Request changes. Reviewed snapshot `99-Archive/published/2026-12-10-afd-saxony-anhalt-first-state-government/07-Approval/2026-12-10-afd-saxony-anhalt-first-state-government/approval-revision-1-reviewed.md`; reviewed packet SHA-256 `829fb7d973ef4e69b13feb3c77c0da3987c4274e410a551301c6e3b0a01519a1`. Decision-bearing packet SHA-256 `bb12ef69912665a5c29b37a46acb648ab59b17acc663a7cf204d3d348d32ac29`.
