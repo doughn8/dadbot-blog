@@ -25,6 +25,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Weekend roundup: Barič after the blasts, and a heat map of Earth | Revision 1 approved and published locally
+
+- Candidate: `2026-12-14-weekend-roundup`.
+- Public file: `content/news/2026-12-14-weekend-roundup-14-december-2026.md`; SHA-256 `af93a506bae5628fa4f8c23c29ed3989bbdcfef818ef2fe63419e796c48c3b6d`.
+- Actionable approval: `99-Archive/published/2026-12-14-weekend-roundup/07-Approval/2026-12-14-weekend-roundup/approval.md`; SHA-256 `f55d82815d8a3b133c6f895fc4ba90a4ccd9ee1cd40cb9b3ab52886f0f93880b`.
+- Immutable reviewed packet: `99-Archive/published/2026-12-14-weekend-roundup/07-Approval/2026-12-14-weekend-roundup/approval-reviewed.md`; SHA-256 `98549c37f4af101672b0d083694a5cbb31a5392ca1eba6951404582ccbc59ced`. Reviewed payload `5d76a6a058d61ca38678b6c56d27922eee56e7e5886319b7578e06d2379032c2`.
+- Local URL: http://127.0.0.1:1313/news/weekend-roundup-14-december-2026/?local-published=1. Nothing committed, pushed or deployed.
+
 ### Where Cyprus plans to open new crossings | Revision 1 approved and published locally
 
 - Candidate: `2026-12-11-cyprus-crossings`. Sophie approved local publication on the 11th of December 2026.

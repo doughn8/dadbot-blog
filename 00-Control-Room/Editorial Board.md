@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (idea)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/idea.md`; SHA-256 `e6b3f85296e08d64bdb0b5e967aea78426e97527d1e7f9852def9952321263bd`. Ledger SHA-256 `780d34df0b4ecbb9db0cf658cfcff7ba3eb2c8a43ef5123ec370282118fdfbfe`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/idea/result.json`; Idea → Brief is an internal checkpoint.
+
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Idea checkpoint)
   - Internally checked; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/01-Ideas/2026-12-11-cyprus-crossings/idea.md`; original checkpoint SHA-256 `af7dd85aae2aafd2d4a88fb43b593e48f78b02a634682516222562b634236631`.
@@ -628,6 +633,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (brief)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/02-Briefs/2026-12-14-weekend-roundup/brief.md`; SHA-256 `3ebfad8306c8e50e7394fa3319815786908fbfad302fbd5b13cdca5edde4c94d`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/brief/result.json`; Brief → SEO is an internal checkpoint.
+
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Brief checkpoint)
   - Internally checked; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/02-Briefs/2026-12-11-cyprus-crossings/brief.md`; original checkpoint SHA-256 `bff61d2415dd8b241bf56859619fb288279ef530b9cd49cb04e99d5d7ed517d1`.
@@ -1235,6 +1245,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (seo)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/03-SEO/2026-12-14-weekend-roundup/seo.md`; SHA-256 `a7125e43e71d3b96243801f003bf923689c758b083ed8a031ccbd53dfbbf6b29`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/seo/result.json`; SEO → Draft is an internal checkpoint.
 
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical SEO checkpoint)
   - Internally checked; locally published, no action required.
@@ -1937,6 +1952,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (draft)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/04-Drafts/2026-12-14-weekend-roundup/draft.md`; SHA-256 `34ac6174236a0fed5a1449b8de4c0ed6d39ec6c43fdc23a38af57e09ebd9a726`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/draft/result.json`; Draft → Creative Edit is an internal checkpoint.
 
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Draft checkpoint)
   - Internally checked; locally published, no action required.
@@ -2761,6 +2781,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (creative-edit)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/05-Reviews/2026-12-14-weekend-roundup/creative-edit.md`; SHA-256 `edf9417fde0747aa34457b9d1c7b84c1fad589f2fb0d6ca86e3a17bbbe074ae2`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/creative-edit/result.json`; Creative Edit → Proofread is an internal checkpoint.
 
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Creative Edit checkpoint)
   - Internally checked; locally published, no action required.
@@ -3602,6 +3627,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (proofread)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/05-Reviews/2026-12-14-weekend-roundup/proofread.md`; SHA-256 `1f1235ba58c22e5830485a28138f4a9b182c495dc27d855fff8ae45f30035c67`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/proofread/result.json`; Proofread → Design is an internal checkpoint.
+
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Proofread checkpoint)
   - Internally checked; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-11-cyprus-crossings/05-Reviews/2026-12-11-cyprus-crossings/proofread.md`; original checkpoint SHA-256 `2a7f4649b7dc1304c22e9c2b6ba2c43d350bd7911aba9c706a7f6075eaf72b59`.
@@ -4435,6 +4465,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth | revision 1 (design)
+  - Candidate: `2026-12-14-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-14-weekend-roundup/06-Design/2026-12-14-weekend-roundup/design.md`; SHA-256 `9b45a33111ecb73015860d23df082d819e3c42a38d7b934019324cf15c8632da`. Ledger SHA-256 `4d7e64a918d889327795dc38c732dd6a922585c21eaa69156cc513608094bbba`.
+  - Run: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/run.md`; checks: `99-Archive/published/2026-12-14-weekend-roundup/01-Ideas/2026-12-14-weekend-roundup/checks/design/result.json`; Design → Final Approval is an internal checkpoint.
 
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1; historical Design checkpoint)
   - Internally checked; locally published, no action required.
@@ -5314,6 +5349,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Weekend roundup: Barič after the blasts, and a heat map of Earth (`2026-12-14-weekend-roundup`, revision 1)
+  - Published locally.
+  - Public file: `content/news/2026-12-14-weekend-roundup-14-december-2026.md`; SHA-256 `af93a506bae5628fa4f8c23c29ed3989bbdcfef818ef2fe63419e796c48c3b6d`.
+  - Actionable approval: `99-Archive/published/2026-12-14-weekend-roundup/07-Approval/2026-12-14-weekend-roundup/approval.md`; SHA-256 `f55d82815d8a3b133c6f895fc4ba90a4ccd9ee1cd40cb9b3ab52886f0f93880b`.
+  - Immutable reviewed packet: `99-Archive/published/2026-12-14-weekend-roundup/07-Approval/2026-12-14-weekend-roundup/approval-reviewed.md`; SHA-256 `98549c37f4af101672b0d083694a5cbb31a5392ca1eba6951404582ccbc59ced`. Reviewed payload `5d76a6a058d61ca38678b6c56d27922eee56e7e5886319b7578e06d2379032c2`.
+  - Local URL: http://127.0.0.1:1313/news/weekend-roundup-14-december-2026/?local-published=1. Nothing committed, pushed or deployed.
 
 - [x] Where Cyprus plans to open new crossings (`2026-12-11-cyprus-crossings`, revision 1)
   - Published locally; no editorial action pending.
