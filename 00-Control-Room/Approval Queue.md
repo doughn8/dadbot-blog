@@ -25,6 +25,12 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (published locally)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; Sophie approved the 870-word revision on the 15th of December 2026. Local publication verified. No commit, push or deployment.
+  - Public file: `content/news/2026-12-15-ukraine-christmas-ceasefire.md`; SHA-256 `954c3db1e72fc77bb3b2eb8bd471380a45db8570883033f74f9aeb9c01cdbeb2`. Local page: http://127.0.0.1:1313/news/ukraine-christmas-ceasefire/?local=published-r2#what-a-pause-could-mean-in-odesa.
+  - Exact reviewed packet: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/approval-revision-2-reviewed.md`; SHA-256 `3bcfcef4b22a64ca76395063b85908e1af745022c6535ba32b081b4218151ac2`; payload SHA-256 `36e143046556b324e7a7833deab5a1cbdd72186592a9e86430c48b64f029d187`.
+  - Actionable packet: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/approval-revision-2.md`; SHA-256 `96426d0a1e3efbef3fd403b562709c7204d26fe6abd17aacdbb457014d312b1a`. Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checklist: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/publish-checklist.md`.
+
 ### HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 published locally
 
 - Candidate `2026-12-14-hbo-harry-potter-preview`; approved by Sophie on 2026-12-14 for local publication only.
@@ -1753,6 +1759,11 @@ Sophie notes: Discarded locally on 2026-07-08.
 
 
 ## Revision History
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (historical; Request changes)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; requested Odesa trim, not approved for publication.
+  - Exact reviewed packet: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/revision-2/history/reviewed-approval-revision-1.md`; SHA-256 `b6aba231a55b77a292e84cfa3a3c50bb80fd2adaef216de4414161d816358e01`. Payload SHA-256 `0a5f691be5c58387ae828f1156fdbdf3f5a9eeeb83ed069ccc621a8b74198315`.
+  - Decision-bearing record: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/approval.md`; SHA-256 `237b4e9744ecb60b619f4a23269a9ce9a980ac148fc9e39cc02c6ba6e7c308d4`. Revision 1 preview superseded.
 
 - HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 superseded: **Request changes**. Reviewed packet `31519ca1cc47d3150db97dd2557a66641bfb84b351089489ad4f23d60edd915d`; reviewed payload `805be99d28ef88cae312bd115191b69a308ba62fbf75aa9b05342486aa4f892a`. Revision 3 merges the closing sections.
 

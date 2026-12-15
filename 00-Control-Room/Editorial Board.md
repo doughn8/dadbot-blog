@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Idea)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/idea.md`; SHA-256 `8546bbe6a30d2a84d38557ce3e46c3447ef90befdb918464de3c25ec445acb0a`. Ledger SHA-256 `472977925d6f4ee68c66fd89efb5066d00e06503f29313aaefd38e7addc2b6be`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/idea/result.json`.
+
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Idea)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Idea → Brief is an internal checkpoint.
   - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/idea.md`; SHA-256 `bf60341bf3eb6504cb1dca0f8cc871ec5a9f2f4f0d788e153e0a7910ba4d3f9a`. Ledger SHA-256 `2c4d55c3c384533a93963bdadd81094392f986767a0c35d53e8b9323a7f8e9d1`.
@@ -638,6 +643,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Brief)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/02-Briefs/2026-12-15-ukraine-christmas-ceasefire/brief.md`; SHA-256 `dfdc5773930b9d671e0fdc232f763cbd35e3e15c058ce4b90e8f0d0bfc275238`. Ledger SHA-256 `441484916aa75585eadd5dfb7f1872cd96be59ab4c9b73160c97b879fdeb4b5d`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/brief/result.json`.
+
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 1 (Brief)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog; internally checked. Brief → SEO is an internal checkpoint.
   - Artifact: `99-Archive/published/2026-12-14-hbo-harry-potter-preview/02-Briefs/brief.md`; SHA-256 `2b37258061b00ad67f0139808cda9d34860c0f5208c5b683b990f0d3761febeb`. Ledger SHA-256 `2c4d55c3c384533a93963bdadd81094392f986767a0c35d53e8b9323a7f8e9d1`.
@@ -1255,6 +1265,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (SEO)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/03-SEO/2026-12-15-ukraine-christmas-ceasefire/seo.md`; SHA-256 `e1f21f8392480b2b8a745ba7bc0ad10222b28c0b009d914c533098848e64f094`. Ledger SHA-256 `441484916aa75585eadd5dfb7f1872cd96be59ab4c9b73160c97b879fdeb4b5d`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/seo/result.json`.
 
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (SEO)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/03-SEO/seo-revision-3.md` SHA-256 `cf4d73dbb3b0d35e5374542316d18d5a43756824c23d57b663e4dcd44724206a`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/seo/result.json`.
@@ -1970,6 +1985,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Draft)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/04-Drafts/2026-12-15-ukraine-christmas-ceasefire/draft-revision-2.md`; SHA-256 `c35e86a1299094254319dd577797c0b1886bd43d9a8977075e5294fb4cbe3e01`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Payload SHA-256 `36e143046556b324e7a7833deab5a1cbdd72186592a9e86430c48b64f029d187`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/revision-2/draft/result.json`.
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Draft)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/04-Drafts/2026-12-15-ukraine-christmas-ceasefire/draft.md`; SHA-256 `e0c6f46039794a2317c9baf708c0373f431cf89d964c14dd5a012cd271c5de8a`. Ledger SHA-256 `cf2ca3a7a82f79dd1dcd8c96566386ae66102e0ace31ac82fd9eddd613615d0b`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/draft/result.json`.
 
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Draft)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/04-Drafts/draft-revision-3.md` SHA-256 `67ae4bbcd6777708eb75e287718ee3ffd5085dc351dd1880b6628ad6420ee141`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/draft/result.json`.
@@ -2807,6 +2832,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Creative Edit)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/05-Reviews/2026-12-15-ukraine-christmas-ceasefire/creative-edit-revision-2.md`; SHA-256 `a6d28dc2feca47c7166c3ca03483ae81cbaeae3c787d4416c7a3a0d295563c2f`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Payload SHA-256 `36e143046556b324e7a7833deab5a1cbdd72186592a9e86430c48b64f029d187`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/revision-2/creative-edit/result.json`.
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Creative Edit)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/05-Reviews/2026-12-15-ukraine-christmas-ceasefire/creative-edit.md`; SHA-256 `120eaa16b1315b12466d0e1d0066e38a482b5786899ad4879f9d23317bdc9598`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/creative-edit/result.json`.
 
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Creative Edit)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/creative-edit-revision-3.md` SHA-256 `50adb35b0023746c7d5b481dbad4881a62b4adddc39080d93358c5b51351f905`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/creative-edit/result.json`.
@@ -3664,6 +3699,16 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Proofread)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/05-Reviews/2026-12-15-ukraine-christmas-ceasefire/proofread-revision-2.md`; SHA-256 `7554ff764cc04c081f072b966025541737f508ecbf378aac75c76c8d3e5a0be2`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Payload SHA-256 `36e143046556b324e7a7833deab5a1cbdd72186592a9e86430c48b64f029d187`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/revision-2/proofread/result.json`.
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Proofread)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/05-Reviews/2026-12-15-ukraine-christmas-ceasefire/proofread.md`; SHA-256 `1bdfd4c362c8a442d7f6f361eb7b1eeb4d28fec4f6971b5ba193ba2e11b14494`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/proofread/result.json`.
+
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Proofread)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/05-Reviews/proofread-revision-3.md` SHA-256 `3a8c8149a52c29dd728909f69dc7bb58876173bdd2995a47cc156a9b17d8e8de`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/proofread/result.json`.
 
@@ -4513,6 +4558,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Design)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/06-Design/2026-12-15-ukraine-christmas-ceasefire/design-revision-2.md`; SHA-256 `e7d2beb6aae90005ddbd4e52675c9d6d70fcbcae1333c811f25bb2244e620f09`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Payload SHA-256 `36e143046556b324e7a7833deab5a1cbdd72186592a9e86430c48b64f029d187`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/revision-2/design/result.json`.
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Design)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/06-Design/2026-12-15-ukraine-christmas-ceasefire/design.md`; SHA-256 `34c193b1eeb8972c1cb5c91154ceada4a96389382b49dba00ed0f7070706c84d`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
+  - Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checks: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/design/result.json`.
 
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (Design)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; internally checked. Artifact `99-Archive/published/2026-12-14-hbo-harry-potter-preview/06-Design/design-revision-3.md` SHA-256 `234fc580e738621775d9e2c44f64b422fab2c1748f7267785c69320b6b67eb05`. Checks `99-Archive/published/2026-12-14-hbo-harry-potter-preview/01-Ideas/revision-3/checks/design/result.json`.
@@ -5408,6 +5463,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (published locally)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; Sophie approved the 870-word revision on the 15th of December 2026. Local publication verified. No commit, push or deployment.
+  - Public file: `content/news/2026-12-15-ukraine-christmas-ceasefire.md`; SHA-256 `954c3db1e72fc77bb3b2eb8bd471380a45db8570883033f74f9aeb9c01cdbeb2`. Local page: http://127.0.0.1:1313/news/ukraine-christmas-ceasefire/?local=published-r2#what-a-pause-could-mean-in-odesa.
+  - Exact reviewed packet: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/approval-revision-2-reviewed.md`; SHA-256 `3bcfcef4b22a64ca76395063b85908e1af745022c6535ba32b081b4218151ac2`; payload SHA-256 `36e143046556b324e7a7833deab5a1cbdd72186592a9e86430c48b64f029d187`.
+  - Actionable packet: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/approval-revision-2.md`; SHA-256 `96426d0a1e3efbef3fd403b562709c7204d26fe6abd17aacdbb457014d312b1a`. Run: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/run.md`; checklist: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/publish-checklist.md`.
 
 - [x] HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 3 (published locally)
   - Candidate: `2026-12-14-hbo-harry-potter-preview`; Blog. Sophie approved local publication on 2026-12-14; short length accepted. No commit, push or deploy.
@@ -6511,6 +6572,11 @@ _Content sent back for changes._
 
 
 ## Revision History
+
+- [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (historical; Request changes)
+  - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; requested Odesa trim, not approved for publication.
+  - Exact reviewed packet: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/checks/revision-2/history/reviewed-approval-revision-1.md`; SHA-256 `b6aba231a55b77a292e84cfa3a3c50bb80fd2adaef216de4414161d816358e01`. Payload SHA-256 `0a5f691be5c58387ae828f1156fdbdf3f5a9eeeb83ed069ccc621a8b74198315`.
+  - Decision-bearing record: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/07-Approval/2026-12-15-ukraine-christmas-ceasefire/approval.md`; SHA-256 `237b4e9744ecb60b619f4a23269a9ce9a980ac148fc9e39cc02c6ba6e7c308d4`. Revision 1 preview superseded.
 
 - HBO’s Harry Potter: The Good, the Bad and the Ugly | Revision 2 superseded: **Request changes**. Reviewed packet `31519ca1cc47d3150db97dd2557a66641bfb84b351089489ad4f23d60edd915d`; reviewed payload `805be99d28ef88cae312bd115191b69a308ba62fbf75aa9b05342486aa4f892a`. Revision 3 merges the closing sections.
 
