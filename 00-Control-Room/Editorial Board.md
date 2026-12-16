@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (Idea)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/idea.md`; current wrapper SHA-256 `6b0faebb99c23013f43b24526fd9839cb99c5a3fc77b839237f4bbbfa2d3cf01`; checked pre-archive SHA-256 `3c3cf4ade0536dceeccd6bf481a7d2ccdd4de21fbb6c97381c4d8b14eeace235`; ledger SHA-256 `23439ab09aaf90a7dbe6a4069029127c35ff043a5feaac9bbf46e9c87cd459a8`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/idea/result.json`.
+
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Idea)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/01-Ideas/2026-12-15-ukraine-christmas-ceasefire/idea.md`; SHA-256 `8546bbe6a30d2a84d38557ce3e46c3447ef90befdb918464de3c25ec445acb0a`. Ledger SHA-256 `472977925d6f4ee68c66fd89efb5066d00e06503f29313aaefd38e7addc2b6be`.
@@ -643,6 +648,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (Brief)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/02-Briefs/2026-12-16-global-stocks-ai-spending/brief.md`; current wrapper SHA-256 `9167fb8b37212c280395bc660e3a68d8d8d9c246e0680c1fdce7af905918a6d1`; checked pre-archive SHA-256 `5278f85014ea3044d05188afa2fc33b1c2c088700d6eb5253170b80ecd12cd3c`; ledger SHA-256 `23439ab09aaf90a7dbe6a4069029127c35ff043a5feaac9bbf46e9c87cd459a8`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/brief/result.json`.
+
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (Brief)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/02-Briefs/2026-12-15-ukraine-christmas-ceasefire/brief.md`; SHA-256 `dfdc5773930b9d671e0fdc232f763cbd35e3e15c058ce4b90e8f0d0bfc275238`. Ledger SHA-256 `441484916aa75585eadd5dfb7f1872cd96be59ab4c9b73160c97b879fdeb4b5d`.
@@ -1265,6 +1275,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (SEO)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/03-SEO/2026-12-16-global-stocks-ai-spending/seo.md`; current wrapper SHA-256 `7a5d741b5468f2dfe7b1e62de8cba364def17722617481c9389b8b09f55535bf`; checked pre-archive SHA-256 `126b44a0e427742f043e6cb55c1b4a3c0d41756fb84203ae7cf8ae18956d4225`; ledger SHA-256 `23439ab09aaf90a7dbe6a4069029127c35ff043a5feaac9bbf46e9c87cd459a8`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/seo/result.json`.
 
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (SEO)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
@@ -1985,6 +2000,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (Draft)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/04-Drafts/2026-12-16-global-stocks-ai-spending/draft.md`; current wrapper SHA-256 `717be7c7c2ccb6657638345f8237752018999255bca0eb263353a68ccaeaaca2`; checked pre-archive SHA-256 `9005aee51c573ae320080f01178a0636b66fea16555022d840ce9866e5f49fbf`; ledger SHA-256 `5e0a56d1b7d5fba6556027342609d1a747011b7b1047976ec2f94b2ea6ac0458`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/draft/result.json`.
 
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Draft)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
@@ -2832,6 +2852,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (Creative Edit)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/05-Reviews/2026-12-16-global-stocks-ai-spending/creative-edit.md`; current wrapper SHA-256 `96ddcdb901629237e067a380a0a13fbcc9f3ae841ff6fa0127a69a7ea8845c1f`; checked pre-archive SHA-256 `5aa88e3267e57c59e982c6cbb79ce3a8f38f64d476ac0c16151a1b39b7fe8c45`; ledger SHA-256 `5e0a56d1b7d5fba6556027342609d1a747011b7b1047976ec2f94b2ea6ac0458`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/creative-edit/result.json`.
 
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Creative Edit)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
@@ -3699,6 +3724,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (Proofread)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/05-Reviews/2026-12-16-global-stocks-ai-spending/proofread.md`; current wrapper SHA-256 `6c7f10fd485ef3e6323a0d0e48efc75ebfd20cce747c29507264bc3737cd1ed0`; checked pre-archive SHA-256 `1ac88710d02fe4e86c5535af43b31de78a395d2c93ccd214d622a017d2a47d55`; ledger SHA-256 `5e0a56d1b7d5fba6556027342609d1a747011b7b1047976ec2f94b2ea6ac0458`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/proofread/result.json`.
+
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Proofread)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-15-ukraine-christmas-ceasefire/05-Reviews/2026-12-15-ukraine-christmas-ceasefire/proofread-revision-2.md`; SHA-256 `7554ff764cc04c081f072b966025541737f508ecbf378aac75c76c8d3e5a0be2`. Ledger SHA-256 `931ca1dcb7914658d3a903c573d23d50a2404858a633697f431f34eca90ff8cb`.
@@ -4558,6 +4588,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (Design)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
+  - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/06-Design/2026-12-16-global-stocks-ai-spending/design.md`; current wrapper SHA-256 `59eddad16f214d2ada62abbf31fed41a19a2bf7aa9ee40c059f494e5d06fe848`; checked pre-archive SHA-256 `0d7a3b5f9e54a6dbaf1d38e1f72ae99d4d9e1ac69b0ce5f6b5bf90d4f226f628`; ledger SHA-256 `5e0a56d1b7d5fba6556027342609d1a747011b7b1047976ec2f94b2ea6ac0458`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/checks/design/result.json`.
 
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (Design)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; historical checkpoint; locally published, no action required.
@@ -5463,6 +5498,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Global stocks stumble as investors question the AI bill | Revision 1 (published locally)
+  - Candidate: `2026-12-16-global-stocks-ai-spending`; News. Approved by Sophie on 2026-12-16. No GitHub or live release.
+  - Content: `content/news/2026-12-16-global-stocks-ai-spending.md`; archive: `99-Archive/published/2026-12-16-global-stocks-ai-spending`; normal preview: `http://127.0.0.1:1313/news/global-stocks-ai-spending/?local=published-r1`.
+  - Decision packet: `99-Archive/published/2026-12-16-global-stocks-ai-spending/07-Approval/2026-12-16-global-stocks-ai-spending/approval.md` SHA-256 `7c34698102ccbe374960f506684b473a9cb8dcdf163fdfb47f6047dd0582473d`; reviewed snapshot `fb5da06f761eed6f268960e1dc2081297ab074ef9187ae26c7da72555f3b9dce`; payload `21c667dce80182de643dace98bc38e40d961a881ad171999562979995d362e5c`.
+  - Run: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/run.md`; checklist: `99-Archive/published/2026-12-16-global-stocks-ai-spending/07-Approval/2026-12-16-global-stocks-ai-spending/publish-checklist.md`.
 
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (published locally)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; Sophie approved the 870-word revision on the 15th of December 2026. Local publication verified. No commit, push or deployment.

@@ -25,6 +25,13 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Global stocks stumble as investors question the AI bill | Revision 1 published locally
+
+- [x] Approve local publication only, Sophie, 2026-12-16.
+- Candidate: `2026-12-16-global-stocks-ai-spending`; News, text-led and cover-free. Content: `content/news/2026-12-16-global-stocks-ai-spending.md`. Archive: `99-Archive/published/2026-12-16-global-stocks-ai-spending`.
+- Decision packet: `99-Archive/published/2026-12-16-global-stocks-ai-spending/07-Approval/2026-12-16-global-stocks-ai-spending/approval.md` SHA-256 `7c34698102ccbe374960f506684b473a9cb8dcdf163fdfb47f6047dd0582473d`; reviewed snapshot `fb5da06f761eed6f268960e1dc2081297ab074ef9187ae26c7da72555f3b9dce`; payload `21c667dce80182de643dace98bc38e40d961a881ad171999562979995d362e5c`.
+- Checks: `99-Archive/published/2026-12-16-global-stocks-ai-spending/07-Approval/2026-12-16-global-stocks-ai-spending/publish-checklist.md`; verified normal pane `http://127.0.0.1:1313/news/global-stocks-ai-spending/?local=published-r1`. Commit, push and deployment not authorised.
+
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 2 (published locally)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; Sophie approved the 870-word revision on the 15th of December 2026. Local publication verified. No commit, push or deployment.
   - Public file: `content/news/2026-12-15-ukraine-christmas-ceasefire.md`; SHA-256 `954c3db1e72fc77bb3b2eb8bd471380a45db8570883033f74f9aeb9c01cdbeb2`. Local page: http://127.0.0.1:1313/news/ukraine-christmas-ceasefire/?local=published-r2#what-a-pause-could-mean-in-odesa.
