@@ -25,6 +25,16 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### The UK is on course for its warmest year on record | Revision 2 (Published locally)
+
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; revision 2; approved by Sophie on 2026-12-17; published locally only.
+  - Article: `content/news/2026-12-17-uk-warmest-year-2026.md`. Verified local URL: http://127.0.0.1:1313/news/uk-warmest-year-2026/?local=published-r2.
+  - Archive: `99-Archive/published/2026-12-17-uk-warmest-year-2026`. Decision packet: `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/approval-revision-2.md` SHA-256 `c755c4b226fccbb5bd8d8a14afe4b5cd3f4316f69354785bf582754bff2345e4`.
+  - Exact reviewed packet: `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/approval-revision-2-reviewed.md` SHA-256 `676eec2c66dd141dd48a2b97eb0a1cf004f5526c391432ae46eb1eb3278bad9c`; approved body `a5fad8fc007ed2a0a5493797d37b6914e5167ef438068e1a83fdb003ad6898e6`.
+  - Checklist: `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/publish-checklist.md`. Four-minute read; text-led, no cover. No commit, push or live deployment.
+
+- [x] Approved for local publication only
+
 ### Global stocks stumble as investors question the AI bill | Revision 1 published locally
 
 - [x] Approve local publication only, Sophie, 2026-12-16.
@@ -1766,6 +1776,13 @@ Sophie notes: Discarded locally on 2026-07-08.
 
 
 ## Revision History
+
+### The UK is on course for its warmest year on record | Revision 1 (superseded)
+
+- [x] Request changes
+- Request: ok try removing any repetative points and get the read time to 4 or 5 min
+- Reviewed packet: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit/revision-2/revision-1-reviewed-packet.md` (`0b13441c401acb53f8b54bf4407528d3f2acfe303e45c554a8be3e7900b0365d`); decision packet `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/approval.md` (`64283da4c913e86e263a0e2a6b38adae27d4715b0ff171fa6b22cf9609e8f183`).
+- Reviewed payload `9a8dbd6dfe3ddf041a8c7cd36e0a2c85d5867e3624379672ca36f969449f9078`. Revision 1 preview and checks are historical. No approval or release.
 
 - [x] Russia and Ukraine’s Christmas ceasefire: what’s been agreed? | Revision 1 (historical; Request changes)
   - Candidate: `2026-12-15-ukraine-christmas-ceasefire`; News; requested Odesa trim, not approved for publication.

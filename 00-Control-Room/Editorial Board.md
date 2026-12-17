@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] The UK is on course for its warmest year on record | Revision 1 (Idea)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Idea → Brief is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/idea.md`; SHA-256 `4ed16c70768a8ebf1d075f075e05c1b14a57a5433f257a9f094abdd78b80bf53`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/idea-sources.json`; SHA-256 `2e9bfa828d528718c51420840eb3974761de720a03dd54250bd0b2cab3e0d6bf`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
+
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (Idea)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
   - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/01-Ideas/2026-12-16-global-stocks-ai-spending/idea.md`; current wrapper SHA-256 `6b0faebb99c23013f43b24526fd9839cb99c5a3fc77b839237f4bbbfa2d3cf01`; checked pre-archive SHA-256 `3c3cf4ade0536dceeccd6bf481a7d2ccdd4de21fbb6c97381c4d8b14eeace235`; ledger SHA-256 `23439ab09aaf90a7dbe6a4069029127c35ff043a5feaac9bbf46e9c87cd459a8`.
@@ -648,6 +653,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] The UK is on course for its warmest year on record | Revision 1 (Brief)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Brief → SEO is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/02-Briefs/2026-12-17-uk-warmest-year-2026/brief.md`; SHA-256 `e9ab066d3b79fa231b7edb7828e0d9c2da9d5ef632ac99f5106b506e93279101`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/02-Briefs/2026-12-17-uk-warmest-year-2026/brief-sources.json`; SHA-256 `2e9bfa828d528718c51420840eb3974761de720a03dd54250bd0b2cab3e0d6bf`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
+
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (Brief)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
   - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/02-Briefs/2026-12-16-global-stocks-ai-spending/brief.md`; current wrapper SHA-256 `9167fb8b37212c280395bc660e3a68d8d8d9c246e0680c1fdce7af905918a6d1`; checked pre-archive SHA-256 `5278f85014ea3044d05188afa2fc33b1c2c088700d6eb5253170b80ecd12cd3c`; ledger SHA-256 `23439ab09aaf90a7dbe6a4069029127c35ff043a5feaac9bbf46e9c87cd459a8`.
@@ -1275,6 +1285,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] The UK is on course for its warmest year on record | Revision 1 (SEO)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. SEO → Draft is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/03-SEO/2026-12-17-uk-warmest-year-2026/seo.md`; SHA-256 `cd6fea62e340da757f19183d7f2f380a4f44676249aab4616f7443155407981a`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/03-SEO/2026-12-17-uk-warmest-year-2026/seo-sources.json`; SHA-256 `33aaa7f7db4b94d37efac1988a47f90064925a2ede61fe4fdcc3731e692db2be`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
 
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (SEO)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
@@ -2000,6 +2015,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] The UK is on course for its warmest year on record | Revision 1 (Draft)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Draft → Creative Edit is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/04-Drafts/2026-12-17-uk-warmest-year-2026/draft.md`; SHA-256 `d26e0ae46506b8810116f301516e57893b50c348d813810b0cd8fa796dfdb722`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/04-Drafts/2026-12-17-uk-warmest-year-2026/draft-sources.json`; SHA-256 `92ffc1e469bff730481ac565b66e6f163c38d181a34f2777776921976ef38821`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
 
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (Draft)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
@@ -2852,6 +2872,15 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] The UK is on course for its warmest year on record | Revision 2 (Creative Edit)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; internally checked.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/creative-edit-revision-2.md`; SHA-256 `b6df5ad67b648c62e8bc0f870899bc7826e368bc13db6f7d2e770b1d97bb0d55`; payload `a5fad8fc007ed2a0a5493797d37b6914e5167ef438068e1a83fdb003ad6898e6`.
+
+- [x] The UK is on course for its warmest year on record | Revision 1 (Creative Edit)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Creative Edit → Proofread is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/creative-edit.md`; SHA-256 `b76eefb4b9eb7f76058bf1dce2d28375701e9b6cc4748bcd68e30d567fe870be`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/creative-edit-sources.json`; SHA-256 `92ffc1e469bff730481ac565b66e6f163c38d181a34f2777776921976ef38821`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
 
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (Creative Edit)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
@@ -3724,6 +3753,15 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] The UK is on course for its warmest year on record | Revision 2 (Proofread)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; internally checked.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/proofread-revision-2.md`; SHA-256 `0fb8d5abf7c645da0a2376128372edbc8c9375595f8ec950c3e08fb0322809b6`; payload `a5fad8fc007ed2a0a5493797d37b6914e5167ef438068e1a83fdb003ad6898e6`.
+
+- [x] The UK is on course for its warmest year on record | Revision 1 (Proofread)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Proofread → Design is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/proofread.md`; SHA-256 `06265608a2a3ac05515a2190cb6c62cfc8dc3eeb5aa749177d02da29e575c6b5`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/proofread-sources.json`; SHA-256 `92ffc1e469bff730481ac565b66e6f163c38d181a34f2777776921976ef38821`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
+
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (Proofread)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
   - Archive artifact: `99-Archive/published/2026-12-16-global-stocks-ai-spending/05-Reviews/2026-12-16-global-stocks-ai-spending/proofread.md`; current wrapper SHA-256 `6c7f10fd485ef3e6323a0d0e48efc75ebfd20cce747c29507264bc3737cd1ed0`; checked pre-archive SHA-256 `1ac88710d02fe4e86c5535af43b31de78a395d2c93ccd214d622a017d2a47d55`; ledger SHA-256 `5e0a56d1b7d5fba6556027342609d1a747011b7b1047976ec2f94b2ea6ac0458`.
@@ -4588,6 +4626,15 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] The UK is on course for its warmest year on record | Revision 2 (Design)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; internally checked.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/06-Design/2026-12-17-uk-warmest-year-2026/design-revision-2.md`; SHA-256 `e3ba078ac18524f6dc60c81d3e6f1f45aaf271ebf724ae0e5e34d58b96678b82`; payload `a5fad8fc007ed2a0a5493797d37b6914e5167ef438068e1a83fdb003ad6898e6`.
+
+- [x] The UK is on course for its warmest year on record | Revision 1 (Design)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Design → Final Approval is the next internal checkpoint.
+  - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/06-Design/2026-12-17-uk-warmest-year-2026/design.md`; SHA-256 `5cd494283bd78a387bfbc165a5903210a5d9893bb6636ea3449905480e94f5e1`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/06-Design/2026-12-17-uk-warmest-year-2026/design-sources.json`; SHA-256 `92ffc1e469bff730481ac565b66e6f163c38d181a34f2777776921976ef38821`.
+  - Run: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/run.md`; checks: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/audit`.
 
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (Design)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News; historical checkpoint; locally published, no action required.
@@ -5498,6 +5545,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] The UK is on course for its warmest year on record | Revision 2 (Published locally)
+  - Candidate: `2026-12-17-uk-warmest-year-2026`; News; revision 2; approved by Sophie on 2026-12-17; published locally only.
+  - Article: `content/news/2026-12-17-uk-warmest-year-2026.md`. Verified local URL: http://127.0.0.1:1313/news/uk-warmest-year-2026/?local=published-r2.
+  - Archive: `99-Archive/published/2026-12-17-uk-warmest-year-2026`. Decision packet: `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/approval-revision-2.md` SHA-256 `c755c4b226fccbb5bd8d8a14afe4b5cd3f4316f69354785bf582754bff2345e4`.
+  - Exact reviewed packet: `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/approval-revision-2-reviewed.md` SHA-256 `676eec2c66dd141dd48a2b97eb0a1cf004f5526c391432ae46eb1eb3278bad9c`; approved body `a5fad8fc007ed2a0a5493797d37b6914e5167ef438068e1a83fdb003ad6898e6`.
+  - Checklist: `99-Archive/published/2026-12-17-uk-warmest-year-2026/07-Approval/2026-12-17-uk-warmest-year-2026/publish-checklist.md`. Four-minute read; text-led, no cover. No commit, push or live deployment.
 
 - [x] Global stocks stumble as investors question the AI bill | Revision 1 (published locally)
   - Candidate: `2026-12-16-global-stocks-ai-spending`; News. Approved by Sophie on 2026-12-16. No GitHub or live release.
