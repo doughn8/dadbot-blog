@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Idea)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/idea.md`; SHA-256 `913540503ab0f98a0c3d17a0d943ff627afe136d236dba5311032d76f6d6458f`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/idea-sources.json`; SHA-256 `bfd592c65e53ed5c3de971ebc1117998236228f0dc2ef30023b57538a67246f2`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
+
 - [x] The UK is on course for its warmest year on record | Revision 1 (Idea)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Idea → Brief is the next internal checkpoint.
   - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/idea.md`; SHA-256 `4ed16c70768a8ebf1d075f075e05c1b14a57a5433f257a9f094abdd78b80bf53`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/01-Ideas/2026-12-17-uk-warmest-year-2026/idea-sources.json`; SHA-256 `2e9bfa828d528718c51420840eb3974761de720a03dd54250bd0b2cab3e0d6bf`.
@@ -653,6 +658,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Brief)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/02-Briefs/2026-12-18-tiktok-eu-design-fine/brief.md`; SHA-256 `873d21540a46dde6bc6fe146af95fdca6cfbe5c3f810b6605e7e00f6c51dc672`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/02-Briefs/2026-12-18-tiktok-eu-design-fine/brief-sources.json`; SHA-256 `7180e2583ee6e1893e3bc02604f92af4daccb3850819b3cec78764ff391f88a9`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
+
 - [x] The UK is on course for its warmest year on record | Revision 1 (Brief)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Brief → SEO is the next internal checkpoint.
   - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/02-Briefs/2026-12-17-uk-warmest-year-2026/brief.md`; SHA-256 `e9ab066d3b79fa231b7edb7828e0d9c2da9d5ef632ac99f5106b506e93279101`. Ledger: `99-Archive/published/2026-12-17-uk-warmest-year-2026/02-Briefs/2026-12-17-uk-warmest-year-2026/brief-sources.json`; SHA-256 `2e9bfa828d528718c51420840eb3974761de720a03dd54250bd0b2cab3e0d6bf`.
@@ -1285,6 +1295,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (SEO)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/03-SEO/2026-12-18-tiktok-eu-design-fine/seo.md`; SHA-256 `439b95d1b8f0ade6484521b082dec4ffc52725d1f0e9092abaef93a114ba5bc7`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/03-SEO/2026-12-18-tiktok-eu-design-fine/seo-sources.json`; SHA-256 `7180e2583ee6e1893e3bc02604f92af4daccb3850819b3cec78764ff391f88a9`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
 
 - [x] The UK is on course for its warmest year on record | Revision 1 (SEO)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. SEO → Draft is the next internal checkpoint.
@@ -2015,6 +2030,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Draft)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/04-Drafts/2026-12-18-tiktok-eu-design-fine/draft.md`; SHA-256 `b04b79012116066e91b1d16b3e19d0f7a3b0bf8e1e7560c836e50f8bbb63c95b`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/04-Drafts/2026-12-18-tiktok-eu-design-fine/draft-sources.json`; SHA-256 `028636dcb55a16df598866c063f24e1544d88586924340d4d59e364dbe35b6e8`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
 
 - [x] The UK is on course for its warmest year on record | Revision 1 (Draft)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; News; internally checked, not human-approved. Draft → Creative Edit is the next internal checkpoint.
@@ -2872,6 +2892,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Creative Edit)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/05-Reviews/2026-12-18-tiktok-eu-design-fine/creative-edit.md`; SHA-256 `6ad19cb9fffe74dd79682d8e99df095cf06038053ae3281634409f7c093f8893`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/05-Reviews/2026-12-18-tiktok-eu-design-fine/creative-edit-sources.json`; SHA-256 `028636dcb55a16df598866c063f24e1544d88586924340d4d59e364dbe35b6e8`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
 
 - [x] The UK is on course for its warmest year on record | Revision 2 (Creative Edit)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; internally checked.
@@ -3753,6 +3778,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Proofread)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/05-Reviews/2026-12-18-tiktok-eu-design-fine/proofread.md`; SHA-256 `f62e97c67348c03f33168feddc76cbc4a79fd905b543adfeba085feaeab92605`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/05-Reviews/2026-12-18-tiktok-eu-design-fine/proofread-sources.json`; SHA-256 `028636dcb55a16df598866c063f24e1544d88586924340d4d59e364dbe35b6e8`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
+
 - [x] The UK is on course for its warmest year on record | Revision 2 (Proofread)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; internally checked.
   - Artifact: `99-Archive/published/2026-12-17-uk-warmest-year-2026/05-Reviews/2026-12-17-uk-warmest-year-2026/proofread-revision-2.md`; SHA-256 `0fb8d5abf7c645da0a2376128372edbc8c9375595f8ec950c3e08fb0322809b6`; payload `a5fad8fc007ed2a0a5493797d37b6914e5167ef438068e1a83fdb003ad6898e6`.
@@ -4626,6 +4656,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Design)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/06-Design/2026-12-18-tiktok-eu-design-fine/design.md`; SHA-256 `1c848058482eeb21c5350ff79a66ae94eafaf98dfb35e00494df983937b5ec08`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/06-Design/2026-12-18-tiktok-eu-design-fine/design-sources.json`; SHA-256 `028636dcb55a16df598866c063f24e1544d88586924340d4d59e364dbe35b6e8`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`; checks: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/audit`.
 
 - [x] The UK is on course for its warmest year on record | Revision 2 (Design)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; internally checked.
@@ -5545,6 +5580,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Published locally)
+  - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; Sophie approved local publication on 2026-12-18.
+  - Content: `content/news/2026-12-18-tiktok-eu-design-fine.md`; SHA-256 `6ed70a53a5d3af1c5e0c2c61c87d6bcd9f4499e5461fcb9c958b34a40aa6008b`. Archive: `99-Archive/published/2026-12-18-tiktok-eu-design-fine`.
+  - Approval: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/07-Approval/2026-12-18-tiktok-eu-design-fine/approval.md`; SHA-256 `fc73b20e4eecb3c44b0af3d7bbb982601d2904d75c713881068a769891be6162`. Reviewed snapshot: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/07-Approval/2026-12-18-tiktok-eu-design-fine/approval-reviewed.md`; SHA-256 `a7279b328bf58b93bbdc90df9a8f315254bf650465a39baec933dc08082f424c`. Payload `b0187f45d94f862426d340fc7c88ddc0fd32df69e31e92dba4f7e4c7663c05c4`.
+  - Run: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/run.md`. Verified normal checkout: http://127.0.0.1:1313/news/tiktok-eu-design-fine/?local=published-r1. No commit, push or deploy.
 
 - [x] The UK is on course for its warmest year on record | Revision 2 (Published locally)
   - Candidate: `2026-12-17-uk-warmest-year-2026`; News; revision 2; approved by Sophie on 2026-12-17; published locally only.

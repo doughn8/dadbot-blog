@@ -25,6 +25,13 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Published locally)
+
+- Candidate: `2026-12-18-tiktok-eu-design-fine`; News, text-led and cover-free. Approved by Sophie on 2026-12-18.
+- Content: `content/news/2026-12-18-tiktok-eu-design-fine.md`. Archive: `99-Archive/published/2026-12-18-tiktok-eu-design-fine`.
+- Approval: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/07-Approval/2026-12-18-tiktok-eu-design-fine/approval.md`; SHA-256 `fc73b20e4eecb3c44b0af3d7bbb982601d2904d75c713881068a769891be6162`. Reviewed snapshot: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/07-Approval/2026-12-18-tiktok-eu-design-fine/approval-reviewed.md`; SHA-256 `a7279b328bf58b93bbdc90df9a8f315254bf650465a39baec933dc08082f424c`. Payload `b0187f45d94f862426d340fc7c88ddc0fd32df69e31e92dba4f7e4c7663c05c4`.
+- Checklist: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/07-Approval/2026-12-18-tiktok-eu-design-fine/publish-checklist.md`. Normal checkout preview: http://127.0.0.1:1313/news/tiktok-eu-design-fine/?local=published-r1. No commit, push or deployment.
+
 ### The UK is on course for its warmest year on record | Revision 2 (Published locally)
 
   - Candidate: `2026-12-17-uk-warmest-year-2026`; News; revision 2; approved by Sophie on 2026-12-17; published locally only.
