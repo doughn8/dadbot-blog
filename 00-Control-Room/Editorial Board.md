@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Idea)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/idea.md`; SHA-256 `55a578748167b675af32337f008d690704ffbee02b24bbba762be7bfaa581b31`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/idea-sources.json`; SHA-256 `55e9c3f72eb23c9134ff22f1d9c81adba67397cd122c1cca4b3fea2944dfc419`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/idea`.
+
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Idea)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/idea.md`; SHA-256 `913540503ab0f98a0c3d17a0d943ff627afe136d236dba5311032d76f6d6458f`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/01-Ideas/2026-12-18-tiktok-eu-design-fine/idea-sources.json`; SHA-256 `bfd592c65e53ed5c3de971ebc1117998236228f0dc2ef30023b57538a67246f2`.
@@ -658,6 +663,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Brief)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/02-Briefs/2026-12-20-epstein-files-after-the-veto/brief.md`; SHA-256 `79c788305496973e488371c6771e2b87252ad8e7729f6d2f2010c45fd9fdbbb1`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/02-Briefs/2026-12-20-epstein-files-after-the-veto/brief-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/brief`.
+
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Brief)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/02-Briefs/2026-12-18-tiktok-eu-design-fine/brief.md`; SHA-256 `873d21540a46dde6bc6fe146af95fdca6cfbe5c3f810b6605e7e00f6c51dc672`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/02-Briefs/2026-12-18-tiktok-eu-design-fine/brief-sources.json`; SHA-256 `7180e2583ee6e1893e3bc02604f92af4daccb3850819b3cec78764ff391f88a9`.
@@ -1295,6 +1305,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (SEO)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
+  - Artifact `99-Archive/published/2026-12-20-epstein-files-after-the-veto/03-SEO/2026-12-20-epstein-files-after-the-veto/seo-revision-2.md` SHA-256 `4bb13065182f435a665bf23b08dde0f2d87cceeab889e0d1b214038d2d878609`; ledger SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Checks `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/revision-2/checks/seo`; historical checkpoint; locally published, no action required.
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (SEO)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/03-SEO/2026-12-20-epstein-files-after-the-veto/seo.md`; SHA-256 `4153a8f0a9f54c50dd561bb812b1e4c4b057b44f2275a90ad3ed5061b269dd5f`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/03-SEO/2026-12-20-epstein-files-after-the-veto/seo-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/seo`.
 
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (SEO)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
@@ -2030,6 +2050,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Draft)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
+  - Artifact `99-Archive/published/2026-12-20-epstein-files-after-the-veto/04-Drafts/2026-12-20-epstein-files-after-the-veto/draft-revision-2.md` SHA-256 `95badb963fa624f133ff304f25802f34b4ef5c8893f968a4008642017bb53d5b`; ledger SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Checks `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/revision-2/checks/draft`; historical checkpoint; locally published, no action required.
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Draft)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/04-Drafts/2026-12-20-epstein-files-after-the-veto/draft.md`; SHA-256 `20eb9d24262142045ae60d2e834291a09393634061f15701b588c91a20c3aff4`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/04-Drafts/2026-12-20-epstein-files-after-the-veto/draft-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/draft`. Payload SHA-256 `8b94a59783724bec7a1cb157d3d44bb74517b19f668f760629a395eeddc883cf`.
 
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Draft)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
@@ -2892,6 +2922,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Creative Edit)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
+  - Artifact `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/creative-edit-revision-2.md` SHA-256 `c61c34eb09b1953e5211339cdd0b76bd4e02d34e1c0c40a963fd0175fca529b8`; ledger SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Checks `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/revision-2/checks/creative-edit`; historical checkpoint; locally published, no action required.
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Creative Edit)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/creative-edit.md`; SHA-256 `25e84b1f29e51933ae035ac9ac7aa17e98375555e1b9f64aae6de8a7f8e7e506`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/creative-edit-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/creative-edit`. Payload SHA-256 `bd2ea10395888161cd296b4f170b596b94a9af64a0d89197616e77c4fdf06659`.
 
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Creative Edit)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
@@ -3778,6 +3818,16 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Proofread)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
+  - Artifact `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/proofread-revision-2.md` SHA-256 `59c3505dca2614372ece4aacbb2e1f24234cb718f727e78acb2113152bad11ec`; ledger SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Checks `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/revision-2/checks/proofread`; historical checkpoint; locally published, no action required.
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Proofread)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/proofread.md`; SHA-256 `5ae4f548af1d01a25dd7907c7033b41f1ec01f406390c9c7c02c70fbe1f3a001`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/proofread-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/proofread`. Payload SHA-256 `bd2ea10395888161cd296b4f170b596b94a9af64a0d89197616e77c4fdf06659`.
+
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Proofread)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/05-Reviews/2026-12-18-tiktok-eu-design-fine/proofread.md`; SHA-256 `f62e97c67348c03f33168feddc76cbc4a79fd905b543adfeba085feaeab92605`. Ledger: `99-Archive/published/2026-12-18-tiktok-eu-design-fine/05-Reviews/2026-12-18-tiktok-eu-design-fine/proofread-sources.json`; SHA-256 `028636dcb55a16df598866c063f24e1544d88586924340d4d59e364dbe35b6e8`.
@@ -4656,6 +4706,16 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Design)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
+  - Artifact `99-Archive/published/2026-12-20-epstein-files-after-the-veto/06-Design/2026-12-20-epstein-files-after-the-veto/design-revision-2.md` SHA-256 `0e9c981ae76132ecf61eacb00b427a288bba10e97b8b8dee4ae7bc9161ac6f33`; ledger SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Checks `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/revision-2/checks/design`; historical checkpoint; locally published, no action required.
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Design)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
+  - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/06-Design/2026-12-20-epstein-files-after-the-veto/design.md`; SHA-256 `002c30ce6d69d631e5b8cfef47a44cb0d38fc5538c8f17dde33661307bb8043d`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/06-Design/2026-12-20-epstein-files-after-the-veto/design-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
+  - Run: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/run.md`; checks: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/audit/checks/design`. Payload SHA-256 `bd2ea10395888161cd296b4f170b596b94a9af64a0d89197616e77c4fdf06659`.
 
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Design)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; internally checked, not human-approved.
@@ -5580,6 +5640,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Published locally)
+  - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; Sophie approved revision 2 for local publication only.
+  - Content `content/posts/epstein-files-after-the-veto.md` SHA-256 `334890ac5a75bd724fe30f19459beaca5972eb0c0f800d98db630f755cd28848`; payload `92165ba100bc705c972f6b3cd8a005c10f342c99cb6f7f3cd6e41a00c93a937d`.
+  - Approval `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/approval-revision-2.md` SHA-256 `6d6c43c15b3de12c10c4fef439077aced21e2e57135bfd645b399d8972a66002`; reviewed snapshot `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/approval-reviewed-r2.md` SHA-256 `195ca61adbdad5c4081e4becfa901689a85e0dd52ca036adcee4cfdfd0f70d43`.
+  - Published local route http://127.0.0.1:1313/posts/epstein-files-after-the-veto/?local=published-r2#dadbot-take; checklist `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/publication-checklist-r2.md`. No commit, push or live deployment.
 
 - [x] TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Published locally)
   - Candidate: `2026-12-18-tiktok-eu-design-fine`; News; Sophie approved local publication on 2026-12-18.

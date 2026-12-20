@@ -25,6 +25,13 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Published locally)
+
+- Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; Sophie approved local publication only at 2026-12-20T14:56:33+01:00. Revision 2 length: 1375 words.
+- Public content `content/posts/epstein-files-after-the-veto.md` SHA-256 `334890ac5a75bd724fe30f19459beaca5972eb0c0f800d98db630f755cd28848`; exact approved payload `92165ba100bc705c972f6b3cd8a005c10f342c99cb6f7f3cd6e41a00c93a937d`.
+- Archived decision `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/approval-revision-2.md` SHA-256 `6d6c43c15b3de12c10c4fef439077aced21e2e57135bfd645b399d8972a66002`; immutable reviewed snapshot `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/approval-reviewed-r2.md` SHA-256 `195ca61adbdad5c4081e4becfa901689a85e0dd52ca036adcee4cfdfd0f70d43`.
+- Checklist `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/publication-checklist-r2.md`; route http://127.0.0.1:1313/posts/epstein-files-after-the-veto/?local=published-r2#dadbot-take. No commit, push or deployment.
+
 ### TikTok’s €1.91 billion EU fine: what could change in the app? | Revision 1 (Published locally)
 
 - Candidate: `2026-12-18-tiktok-eu-design-fine`; News, text-led and cover-free. Approved by Sophie on 2026-12-18.
@@ -1660,6 +1667,11 @@ Removal note: This is a local content removal, not a GitHub push or live-site de
 ---
 
 ## Revision Needed
+
+### Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Request changes; superseded)
+
+- Candidate: `2026-12-20-epstein-files-after-the-veto`. Reviewed packet `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/approval-reviewed-r1.md`; SHA-256 `e2504c50e14ac8e198ff886b426e3861f8cc06cdc22bcb030aa1e173ac6646dd`. Reviewed payload `bd2ea10395888161cd296b4f170b596b94a9af64a0d89197616e77c4fdf06659`.
+- Decision packet `99-Archive/published/2026-12-20-epstein-files-after-the-veto/07-Approval/2026-12-20-epstein-files-after-the-veto/approval.md` SHA-256 `fafd0d1c536998e2a9240c8ef3840d5464b5137243eae3730cb8c03aaf461160`. Recorded 2026-12-20T14:32:34+01:00. Merge the three closing sections and remove first-person framing. No release authority.
 
 ### The strongest El Niño since 1950: what the record actually measures | Revision 1 returned for changes
 
