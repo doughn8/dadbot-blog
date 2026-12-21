@@ -25,6 +25,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds
+
+- Candidate: `2026-12-21-weekend-roundup` · News · revision 1 · published locally by Sophie’s 2026-12-21 approval.
+- Public file: `content/news/2026-12-21-weekend-roundup-21-december-2026.md`. Normal checkout preview: `http://127.0.0.1:1313/news/weekend-roundup-21-december-2026/?published=2026-12-21-r1`.
+- Archive: `99-Archive/published/2026-12-21-weekend-roundup`. Decision packet: `99-Archive/published/2026-12-21-weekend-roundup/07-Approval/2026-12-21-weekend-roundup/approval.md` (SHA-256 `1315d5142d2319406fb92c35048b3dafb4a264d9517a9da00b572aae8ebcde34`).
+- Approved payload SHA-256: `e7c3556d128d4711e68058a190a8f75a2da302edbada24c0d565d15c647cdb3d`; reviewed snapshot SHA-256: `c8c34f27130a47384408d3afef1e231f5cd1d598b4a02d9d9a77e6bc3378f227`.
+- Checks: text-only News, source refresh before public write, production and normal local HTTP and browser parity. No commit, push or deployment authorised.
+
 ### Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Published locally)
 
 - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; Sophie approved local publication only at 2026-12-20T14:56:33+01:00. Revision 2 length: 1375 words.

@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (idea)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/01-Ideas/2026-12-21-weekend-roundup/idea.md`; current wrapper SHA-256 `c0a4d21a9ab0f31cc501202b2b39fe15f4e7968fe18b54bb675fac6f5e1cbb90` (pre-archive checkpoint `ed1d4b0e599147aca77ad8e2cb91bb1adddcd4b3e0c8ef7262cc8fda39262619`). Ledger SHA-256 `429a6fab6091998e58e2d366b920ed3a2438723da77b8032fa4a4660884983f8`.
+  - Disposition: historical checkpoint; revision 1 published locally.
+
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Idea)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/idea.md`; SHA-256 `55a578748167b675af32337f008d690704ffbee02b24bbba762be7bfaa581b31`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/01-Ideas/2026-12-20-epstein-files-after-the-veto/idea-sources.json`; SHA-256 `55e9c3f72eb23c9134ff22f1d9c81adba67397cd122c1cca4b3fea2944dfc419`.
@@ -663,6 +668,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (brief)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/02-Briefs/2026-12-21-weekend-roundup/brief.md`; current wrapper SHA-256 `6d3ebcb0f0d768a7a9b723eac179c8aa1e708738abe0e70e9c63c8d221e340a7` (pre-archive checkpoint `162f34f0309bb46fe09be85b9b6d51137311b9c630a51c723d8cb68f75058c92`). Ledger SHA-256 `429a6fab6091998e58e2d366b920ed3a2438723da77b8032fa4a4660884983f8`.
+  - Disposition: historical checkpoint; revision 1 published locally.
+
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 1 (Brief)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; internally checked, not human-approved. Historical checkpoint; locally published, no action required.
   - Artifact: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/02-Briefs/2026-12-20-epstein-files-after-the-veto/brief.md`; SHA-256 `79c788305496973e488371c6771e2b87252ad8e7729f6d2f2010c45fd9fdbbb1`. Ledger: `99-Archive/published/2026-12-20-epstein-files-after-the-veto/02-Briefs/2026-12-20-epstein-files-after-the-veto/brief-sources.json`; SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
@@ -1305,6 +1315,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (seo)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/03-SEO/2026-12-21-weekend-roundup/seo.md`; current wrapper SHA-256 `ae0073fd83e8945b2f3c8e27cbbb724ae1ae34771e3ac9adcf7a1a4eecf30655` (pre-archive checkpoint `6eeb4b867d0387133acc8ef62514d5b89d074da82089551e7f35d761050e62c4`). Ledger SHA-256 `429a6fab6091998e58e2d366b920ed3a2438723da77b8032fa4a4660884983f8`.
+  - Disposition: historical checkpoint; revision 1 published locally.
 
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (SEO)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
@@ -2050,6 +2065,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (draft)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/04-Drafts/2026-12-21-weekend-roundup/draft.md`; current wrapper SHA-256 `f5343fb100ea9bd46945e4527f18fa312a013a858860e41b4fac3e5ef8489863` (pre-archive checkpoint `1b1a612c9ee4a62d42af91c7599eb7f84542229ade33b736644704aaeb4c7268`). Ledger SHA-256 `1acb0995718f7cf3b1c1c4a277fd6c39bf4d083e31252c293095a3322af240a9`. Payload SHA-256 `16c0e9e00d06889f1015f9dd2309e86a3386220f10da9573667956683f4ffca7`; 565 prose words.
+  - Disposition: historical checkpoint; revision 1 published locally.
 
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Draft)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
@@ -2922,6 +2942,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (creative-edit)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/05-Reviews/2026-12-21-weekend-roundup/creative-edit.md`; current wrapper SHA-256 `97255b8d34b656c6f038c867c8c7faa75327c339d4f90c0d55673d5568b4af83` (pre-archive checkpoint `0de65407a2f13c094cad2c2e0bc52993135eaf68e1d9d8ddb56a01e0d411a768`). Ledger SHA-256 `1acb0995718f7cf3b1c1c4a277fd6c39bf4d083e31252c293095a3322af240a9`. Payload SHA-256 `4fb35b27479adf1b87ea5cdd5c6837732916063828561cdccbe5a310c84c33c4`; 563 prose words.
+  - Disposition: historical checkpoint; revision 1 published locally.
 
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Creative Edit)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
@@ -3818,6 +3843,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (proofread)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/05-Reviews/2026-12-21-weekend-roundup/proofread.md`; current wrapper SHA-256 `b35426bf6570280432752a8b2702ded13d4f6e0727213f0dc71db20c502f8a27` (pre-archive checkpoint `bfdad17305192b9583c96da4452345184bf2fca5322263e9da194d8e96a23e56`). Ledger SHA-256 `1acb0995718f7cf3b1c1c4a277fd6c39bf4d083e31252c293095a3322af240a9`. Payload SHA-256 `e7c3556d128d4711e68058a190a8f75a2da302edbada24c0d565d15c647cdb3d`; 573 prose words.
+  - Disposition: historical checkpoint; revision 1 published locally.
+
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Proofread)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
   - Artifact `99-Archive/published/2026-12-20-epstein-files-after-the-veto/05-Reviews/2026-12-20-epstein-files-after-the-veto/proofread-revision-2.md` SHA-256 `59c3505dca2614372ece4aacbb2e1f24234cb718f727e78acb2113152bad11ec`; ledger SHA-256 `1b1b4ea3ec167d911530d19cc92c0817edd012cfb6d6054abf022f6e7a15b00f`.
@@ -4706,6 +4736,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (design)
+  - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/06-Design/2026-12-21-weekend-roundup/design.md`; current wrapper SHA-256 `a2e55c99c3913df17042d5e7dd20ec924ada5e89c6015a048df271b828b66e44` (pre-archive checkpoint `d66000457071e153e1352cdf436e6b555e84757604b04fa5b8362075f0d32e8b`). Ledger SHA-256 `1acb0995718f7cf3b1c1c4a277fd6c39bf4d083e31252c293095a3322af240a9`. Payload SHA-256 `e7c3556d128d4711e68058a190a8f75a2da302edbada24c0d565d15c647cdb3d`; 573 prose words.
+  - Disposition: historical checkpoint; revision 1 published locally.
 
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Design)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; checked internally, not human-approved.
@@ -5640,6 +5675,12 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (published locally)
+  - Candidate: `2026-12-21-weekend-roundup` · News. Sophie approved local publication on 2026-12-21; no commit, push or deployment authorised.
+  - Public file: `content/news/2026-12-21-weekend-roundup-21-december-2026.md`; exact approved payload SHA-256 `e7c3556d128d4711e68058a190a8f75a2da302edbada24c0d565d15c647cdb3d`.
+  - Archive: `99-Archive/published/2026-12-21-weekend-roundup`. Decision packet: `99-Archive/published/2026-12-21-weekend-roundup/07-Approval/2026-12-21-weekend-roundup/approval.md`; SHA-256 `1315d5142d2319406fb92c35048b3dafb4a264d9517a9da00b572aae8ebcde34`. Immutable reviewed packet SHA-256 `c8c34f27130a47384408d3afef1e231f5cd1d598b4a02d9d9a77e6bc3378f227`.
+  - Verified normal checkout preview: `http://127.0.0.1:1313/news/weekend-roundup-21-december-2026/?published=2026-12-21-r1`.
 
 - [x] Trump’s veto failed. Will more Epstein files come out? | Revision 2 (Published locally)
   - Candidate: `2026-12-20-epstein-files-after-the-veto`; Blog; Sophie approved revision 2 for local publication only.
