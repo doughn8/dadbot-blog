@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] Smart glasses: who gets a say when they record? | revision 1 (Idea)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/01-Ideas/2026-12-23-smart-glasses-privacy/idea.md` (SHA-256 `e6f541aeda00c9cb7226c8c418072eb168a1d48c133278d344b7e74fa8575e8a`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/01-Ideas/2026-12-23-smart-glasses-privacy/idea-sources.json` (SHA-256 `40a1ad9d3cef9c0299d9f0468788ccab81ee48450d458e56a2b03c89f5736e56`). YAML, contract and applicable evidence/build checks: `audit/checks/idea-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
+
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (idea)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/01-Ideas/2026-12-21-weekend-roundup/idea.md`; current wrapper SHA-256 `c0a4d21a9ab0f31cc501202b2b39fe15f4e7968fe18b54bb675fac6f5e1cbb90` (pre-archive checkpoint `ed1d4b0e599147aca77ad8e2cb91bb1adddcd4b3e0c8ef7262cc8fda39262619`). Ledger SHA-256 `429a6fab6091998e58e2d366b920ed3a2438723da77b8032fa4a4660884983f8`.
@@ -668,6 +673,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] Smart glasses: who gets a say when they record? | revision 1 (Brief)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/02-Briefs/2026-12-23-smart-glasses-privacy/brief.md` (SHA-256 `5be9033f3992209a0cb6db635910f9419e9b1e41ce4968126ab94637d21c6e07`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/02-Briefs/2026-12-23-smart-glasses-privacy/brief-sources.json` (SHA-256 `40a1ad9d3cef9c0299d9f0468788ccab81ee48450d458e56a2b03c89f5736e56`). YAML, contract and applicable evidence/build checks: `audit/checks/brief-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
+
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (brief)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/02-Briefs/2026-12-21-weekend-roundup/brief.md`; current wrapper SHA-256 `6d3ebcb0f0d768a7a9b723eac179c8aa1e708738abe0e70e9c63c8d221e340a7` (pre-archive checkpoint `162f34f0309bb46fe09be85b9b6d51137311b9c630a51c723d8cb68f75058c92`). Ledger SHA-256 `429a6fab6091998e58e2d366b920ed3a2438723da77b8032fa4a4660884983f8`.
@@ -1315,6 +1325,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] Smart glasses: who gets a say when they record? | revision 1 (SEO)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/03-SEO/2026-12-23-smart-glasses-privacy/seo.md` (SHA-256 `0e14102a4ffe98b5f1d8ff03d7af3e452c641fd659750a7e1f3ac99d21dc3874`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/03-SEO/2026-12-23-smart-glasses-privacy/seo-sources.json` (SHA-256 `fde4752c77dbb4c74d74ce18421dda56621f20d9c469bfd0c9df9f806ae2ad3d`). YAML, contract and applicable evidence/build checks: `audit/checks/seo-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (seo)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
@@ -2065,6 +2080,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] Smart glasses: who gets a say when they record? | revision 1 (Draft)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/04-Drafts/2026-12-23-smart-glasses-privacy/draft.md` (SHA-256 `a103912b818e5b9afa263d9dea571c143585b081cb8ac9d5dce4c8df40ee5451`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/04-Drafts/2026-12-23-smart-glasses-privacy/draft-sources.json` (SHA-256 `d362d5289a51b30699980b6c8c8003b24cb47d5e858375ae228dee3de0b40874`). YAML, contract and applicable evidence/build checks: `audit/checks/draft-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (draft)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
@@ -2942,6 +2962,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] Smart glasses: who gets a say when they record? | revision 1 (Creative Edit)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/05-Reviews/2026-12-23-smart-glasses-privacy/creative-edit.md` (SHA-256 `563fc484e0f5f3caf6ed704ce216f399ffc2c7a368af7f4bbbce6ed034978c3e`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/05-Reviews/2026-12-23-smart-glasses-privacy/creative-edit-sources.json` (SHA-256 `d362d5289a51b30699980b6c8c8003b24cb47d5e858375ae228dee3de0b40874`). YAML, contract and applicable evidence/build checks: `audit/checks/creative-edit-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (creative-edit)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
@@ -3843,6 +3868,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] Smart glasses: who gets a say when they record? | revision 1 (Proofread)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/05-Reviews/2026-12-23-smart-glasses-privacy/proofread.md` (SHA-256 `de877eee425c17122100681817029c78758147366e91d71e65a49ab0237b65ae`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/05-Reviews/2026-12-23-smart-glasses-privacy/proofread-sources.json` (SHA-256 `d362d5289a51b30699980b6c8c8003b24cb47d5e858375ae228dee3de0b40874`). YAML, contract and applicable evidence/build checks: `audit/checks/proofread-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
+
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (proofread)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-21-weekend-roundup/05-Reviews/2026-12-21-weekend-roundup/proofread.md`; current wrapper SHA-256 `b35426bf6570280432752a8b2702ded13d4f6e0727213f0dc71db20c502f8a27` (pre-archive checkpoint `bfdad17305192b9583c96da4452345184bf2fca5322263e9da194d8e96a23e56`). Ledger SHA-256 `1acb0995718f7cf3b1c1c4a277fd6c39bf4d083e31252c293095a3322af240a9`. Payload SHA-256 `e7c3556d128d4711e68058a190a8f75a2da302edbada24c0d565d15c647cdb3d`; 573 prose words.
@@ -4736,6 +4766,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] Smart glasses: who gets a say when they record? | revision 1 (Design)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
+  - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/06-Design/2026-12-23-smart-glasses-privacy/design.md` (SHA-256 `e889f32261e5af8b6ac3a407d006bcb55be7e56f5372ecb543de1b76691bc57d`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/06-Design/2026-12-23-smart-glasses-privacy/design-sources.json` (SHA-256 `d362d5289a51b30699980b6c8c8003b24cb47d5e858375ae228dee3de0b40874`). YAML, contract and applicable evidence/build checks: `audit/checks/design-*`.
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (design)
   - Candidate: `2026-12-21-weekend-roundup`; News; internally checked, not human-approved.
@@ -5675,6 +5710,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] Smart glasses: who gets a say when they record? | revision 1 (published locally)
+  - Candidate: `2026-12-23-smart-glasses-privacy`; News; revision 1; published locally by Sophie’s 2026-12-23 approval.
+  - Public file: `content/news/2026-12-23-smart-glasses-privacy.md`. Normal checkout: `http://127.0.0.1:1313/news/smart-glasses-privacy/?published=2026-12-23-r1`.
+  - Archive: `99-Archive/published/2026-12-23-smart-glasses-privacy`. Actionable packet: `99-Archive/published/2026-12-23-smart-glasses-privacy/07-Approval/2026-12-23-smart-glasses-privacy/approval.md` (SHA-256 `c2f65319dc6ade69996ed8ecab6ca29f9a12d846906131a30687c3141492e406`).
+  - Reviewed snapshot: `99-Archive/published/2026-12-23-smart-glasses-privacy/07-Approval/2026-12-23-smart-glasses-privacy/approval-reviewed.md` (SHA-256 `8285f6a550b0dd84346caeec0738ca431e615d1c1ad32066f51c85db8d18c38d`). Exact approved payload SHA-256 `2e3546c2e4b67156775a60fd5bad454e128d7113605dc4bc9f3f36b39d0af58e`.
+  - Source refreshed before write; ordinary Hugo build, HTTP, browser parity and desktop readback passed. Existing News design retained. No commit, push or deployment authorised.
 
 - [x] Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds | revision 1 (published locally)
   - Candidate: `2026-12-21-weekend-roundup` · News. Sophie approved local publication on 2026-12-21; no commit, push or deployment authorised.

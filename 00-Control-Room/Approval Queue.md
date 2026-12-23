@@ -25,6 +25,15 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### Smart glasses: who gets a say when they record? | revision 1 (published locally)
+
+- Candidate: `2026-12-23-smart-glasses-privacy`; News; revision 1; published locally by Sophie’s 2026-12-23 approval.
+- Public file: `content/news/2026-12-23-smart-glasses-privacy.md`. Normal checkout: `http://127.0.0.1:1313/news/smart-glasses-privacy/?published=2026-12-23-r1`.
+- Archive: `99-Archive/published/2026-12-23-smart-glasses-privacy`. Actionable packet: `99-Archive/published/2026-12-23-smart-glasses-privacy/07-Approval/2026-12-23-smart-glasses-privacy/approval.md` (SHA-256 `c2f65319dc6ade69996ed8ecab6ca29f9a12d846906131a30687c3141492e406`).
+- Reviewed snapshot: `99-Archive/published/2026-12-23-smart-glasses-privacy/07-Approval/2026-12-23-smart-glasses-privacy/approval-reviewed.md` (SHA-256 `8285f6a550b0dd84346caeec0738ca431e615d1c1ad32066f51c85db8d18c38d`). Exact approved payload SHA-256 `2e3546c2e4b67156775a60fd5bad454e128d7113605dc4bc9f3f36b39d0af58e`.
+- Source refreshed before write; ordinary Hugo build, HTTP, browser parity and desktop readback passed. Existing News design retained. No commit, push or deployment authorised.
+
+
 ### Weekend roundup: Safe passage for Ebola teams and a race decided by 0.17 seconds
 
 - Candidate: `2026-12-21-weekend-roundup` · News · revision 1 · published locally by Sophie’s 2026-12-21 approval.
