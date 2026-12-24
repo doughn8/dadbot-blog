@@ -7,6 +7,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Ideas
 
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (Idea)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/idea.md` (SHA-256 `f7989cbb5ccc0eb6e0895b830b4ef7261d8a3e764a47f1782bd85844377d1978`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/idea-sources.json` (SHA-256 `34d6095ef0f4b13744cc3c0f89a5d4313f1726ae9fbb94f04eab31762ebd360d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
+
 - [x] Smart glasses: who gets a say when they record? | revision 1 (Idea)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/01-Ideas/2026-12-23-smart-glasses-privacy/idea.md` (SHA-256 `e6f541aeda00c9cb7226c8c418072eb168a1d48c133278d344b7e74fa8575e8a`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/01-Ideas/2026-12-23-smart-glasses-privacy/idea-sources.json` (SHA-256 `40a1ad9d3cef9c0299d9f0468788ccab81ee48450d458e56a2b03c89f5736e56`). YAML, contract and applicable evidence/build checks: `audit/checks/idea-*`.
@@ -673,6 +678,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Briefing
 
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (Brief)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/02-Briefs/2026-12-24-ftse-100-two-week-high/brief.md` (SHA-256 `a73bce44906290782d368908fce24fbef4896c5ce9ebda6f2c7ac2a71c3edfde`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/02-Briefs/2026-12-24-ftse-100-two-week-high/brief-sources.json` (SHA-256 `e96c2e14bdbe33817cb93a5dbd5747f0a0041b316c44119f62fccf2660571f4d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
+
 - [x] Smart glasses: who gets a say when they record? | revision 1 (Brief)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/02-Briefs/2026-12-23-smart-glasses-privacy/brief.md` (SHA-256 `5be9033f3992209a0cb6db635910f9419e9b1e41ce4968126ab94637d21c6e07`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/02-Briefs/2026-12-23-smart-glasses-privacy/brief-sources.json` (SHA-256 `40a1ad9d3cef9c0299d9f0468788ccab81ee48450d458e56a2b03c89f5736e56`). YAML, contract and applicable evidence/build checks: `audit/checks/brief-*`.
@@ -1325,6 +1335,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## SEO
+
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (SEO)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/03-SEO/2026-12-24-ftse-100-two-week-high/seo.md` (SHA-256 `64032a5e6564d09bc28ddda453873e31b8c08138c0da859398b1887eca59d066`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/03-SEO/2026-12-24-ftse-100-two-week-high/seo-sources.json` (SHA-256 `e96c2e14bdbe33817cb93a5dbd5747f0a0041b316c44119f62fccf2660571f4d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Smart glasses: who gets a say when they record? | revision 1 (SEO)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
@@ -2080,6 +2095,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Drafting
+
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (Draft)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/04-Drafts/2026-12-24-ftse-100-two-week-high/draft.md` (SHA-256 `ff6d13a89dabd69af7c0c9b16a70dfea399d05391ac4190ba8f306bca353ad07`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/04-Drafts/2026-12-24-ftse-100-two-week-high/draft-sources.json` (SHA-256 `e96c2e14bdbe33817cb93a5dbd5747f0a0041b316c44119f62fccf2660571f4d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Smart glasses: who gets a say when they record? | revision 1 (Draft)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
@@ -2962,6 +2982,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Creative Edit
+
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (Creative Edit)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/05-Reviews/2026-12-24-ftse-100-two-week-high/creative-edit.md` (SHA-256 `112a566745798fb8c776c1eddd38af0aa46205e7694269a81a861c0efd08eaec`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/05-Reviews/2026-12-24-ftse-100-two-week-high/creative-edit-sources.json` (SHA-256 `e96c2e14bdbe33817cb93a5dbd5747f0a0041b316c44119f62fccf2660571f4d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Smart glasses: who gets a say when they record? | revision 1 (Creative Edit)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
@@ -3868,6 +3893,11 @@ A simple Obsidian board for tracking Dadbot work.
 
 ## Proofreading
 
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (Proofread)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/05-Reviews/2026-12-24-ftse-100-two-week-high/proofread.md` (SHA-256 `5ef593979cb190d3b6d325a2b010e0725b7d56c9f4c06758490877b95c9b6518`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/05-Reviews/2026-12-24-ftse-100-two-week-high/proofread-sources.json` (SHA-256 `e96c2e14bdbe33817cb93a5dbd5747f0a0041b316c44119f62fccf2660571f4d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
+
 - [x] Smart glasses: who gets a say when they record? | revision 1 (Proofread)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
   - Artifact: `99-Archive/published/2026-12-23-smart-glasses-privacy/05-Reviews/2026-12-23-smart-glasses-privacy/proofread.md` (SHA-256 `de877eee425c17122100681817029c78758147366e91d71e65a49ab0237b65ae`), ledger `99-Archive/published/2026-12-23-smart-glasses-privacy/05-Reviews/2026-12-23-smart-glasses-privacy/proofread-sources.json` (SHA-256 `d362d5289a51b30699980b6c8c8003b24cb47d5e858375ae228dee3de0b40874`). YAML, contract and applicable evidence/build checks: `audit/checks/proofread-*`.
@@ -4766,6 +4796,11 @@ A simple Obsidian board for tracking Dadbot work.
 ---
 
 ## Design
+
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (Design)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News, final-review, internally checked. Run: `99-Archive/published/2026-12-24-ftse-100-two-week-high/01-Ideas/2026-12-24-ftse-100-two-week-high/run.md`.
+  - Artifact: `99-Archive/published/2026-12-24-ftse-100-two-week-high/06-Design/2026-12-24-ftse-100-two-week-high/design.md` (SHA-256 `ab4147ac43ab2a6921898a10ae083d6b00ab02b7cdf9ada70007d13c166678f6`); ledger: `99-Archive/published/2026-12-24-ftse-100-two-week-high/06-Design/2026-12-24-ftse-100-two-week-high/design-sources.json` (SHA-256 `e96c2e14bdbe33817cb93a5dbd5747f0a0041b316c44119f62fccf2660571f4d`).
+  - Disposition: historical internal checkpoint; revision 1 published locally. No further stage action.
 
 - [x] Smart glasses: who gets a say when they record? | revision 1 (Design)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; internally checked, not human-approved.
@@ -5710,6 +5745,13 @@ See also: [[Approval Queue]]
 ---
 
 ## Published
+
+- [x] FTSE 100 hits a two-week closing high before Christmas | revision 1 (published locally)
+  - Candidate: `2026-12-24-ftse-100-two-week-high`; News; revision 1; published locally after Sophie’s 2026-12-24 approval.
+  - Public file: `content/news/2026-12-24-ftse-100-two-week-high.md`. Normal checkout: `http://127.0.0.1:1313/news/ftse-100-two-week-high/?published=2026-12-24-r1`.
+  - Archive: `99-Archive/published/2026-12-24-ftse-100-two-week-high`. Approval packet: `99-Archive/published/2026-12-24-ftse-100-two-week-high/07-Approval/2026-12-24-ftse-100-two-week-high/approval.md` (SHA-256 `587796313f8e8cab4ebd1b004de19b0952fa55c2dff4fa2d8b72b33c8ab1252f`).
+  - Exact reviewed snapshot: `99-Archive/published/2026-12-24-ftse-100-two-week-high/07-Approval/2026-12-24-ftse-100-two-week-high/approval-reviewed.md` (SHA-256 `4858134208696c64d87d492b10c63de6f9a453ed98987a2bcd5334fa9b4e62c1`). Article payload SHA-256 `b14f918baa8177c2345890ac74117319aae101b7b1039a7160e87fa275c76c6e`.
+  - Dated sources refreshed before write. Normal build, listing, feed, article DOM, desktop readback and browser exit verified. Existing cover-free News design. Commit, push and deployment not authorised.
 
 - [x] Smart glasses: who gets a say when they record? | revision 1 (published locally)
   - Candidate: `2026-12-23-smart-glasses-privacy`; News; revision 1; published locally by Sophie’s 2026-12-23 approval.

@@ -25,6 +25,14 @@ This is where final Dadbot content waits for Sophie’s sign-off.
 
 ## Approved
 
+### FTSE 100 hits a two-week closing high before Christmas | revision 1 (published locally)
+
+- Candidate: `2026-12-24-ftse-100-two-week-high`; News; revision 1; published locally after Sophie’s 2026-12-24 approval.
+- Public file: `content/news/2026-12-24-ftse-100-two-week-high.md`. Normal checkout: `http://127.0.0.1:1313/news/ftse-100-two-week-high/?published=2026-12-24-r1`.
+- Archive: `99-Archive/published/2026-12-24-ftse-100-two-week-high`. Approval packet: `99-Archive/published/2026-12-24-ftse-100-two-week-high/07-Approval/2026-12-24-ftse-100-two-week-high/approval.md` (SHA-256 `587796313f8e8cab4ebd1b004de19b0952fa55c2dff4fa2d8b72b33c8ab1252f`).
+- Exact reviewed snapshot: `99-Archive/published/2026-12-24-ftse-100-two-week-high/07-Approval/2026-12-24-ftse-100-two-week-high/approval-reviewed.md` (SHA-256 `4858134208696c64d87d492b10c63de6f9a453ed98987a2bcd5334fa9b4e62c1`). Article payload SHA-256 `b14f918baa8177c2345890ac74117319aae101b7b1039a7160e87fa275c76c6e`.
+- Dated sources refreshed before write. Normal build, listing, feed, article DOM, desktop readback and browser exit verified. Existing cover-free News design. Commit, push and deployment not authorised.
+
 ### Smart glasses: who gets a say when they record? | revision 1 (published locally)
 
 - Candidate: `2026-12-23-smart-glasses-privacy`; News; revision 1; published locally by Sophie’s 2026-12-23 approval.
